@@ -139,7 +139,21 @@ Through its investment arm ""Hassad Food"""
 381;Al Rabie Saudi Foods Co.;Saudi Arabia;Private company;https://www.alrabie.com/aboutus;;
 392;Nader & Ebrahim s/o Hassan Co.;Bahrain;Private company;http://www.nehco.com/;https://opencorporates.com/companies/bh/8735-1;"According to OpenCorporates, the company was dissolved in 2015 and current status is ""Under Mortgage"""
 395;Hassan Group;Bahrain;Private company;;;
-400;TVI Pacific Inc.;Canada;;;;
+400;TVI Pacific Inc. (TVI);Canada;Stock-exchange listed company;https://tvipacific.com/;;"TVI is a publicly traded Canadian resource company focused on evaluating and acquiring interests in resource projects across the Asia-Pacific region.
+
+TVI’s management boasts a proven track record of success, including developing the first foreign-invested mine in the Philippines following the enactment of the Philippine Mining Act of 1995. From 2004 to 2014, TVI achieved significant production milestones at the Canatuan mines, including:
+
+- 105,200 ounces of gold,
+
+- 1.8 million ounces of silver,
+
+- 199,778 tonnes of copper concentrate, and
+
+- 30,548 tonnes of zinc concentrate.
+
+During this period, TVI was recognized as one of the most responsible mining operators in the Philippines.
+
+Until 2014, TVI operated through its wholly owned Philippine subsidiary, TVI Resource Development (Phils.) Inc. (“TVIRD”). In December 2013, TVI divested control of TVIRD but retained a 30.66% interest in the joint venture, maintaining joint control and continuing to benefit from the subsidiary’s ongoing operations."
 401;Agricultural Department of the Guangxi Zuang Autonomous Region (ADGZAR);China;State-/government (owned) company;;;
 402;China CAMC Engineering Co. Ltd. (CAMC);China;Private company;http://camce.com.cn/en/;https://opencorporates.com/companies/hk/1555345;"China CAMC Engineering Co., Ltd. (referred to as ""CAMC""), a subsidiary of China National Machinery Industry Corporation. Also called China National Constructional and Agricultural Machinery Import and Export Corp."
 403;Eastern Petroleum Corporation;Philippines;Private company;;;
@@ -159,7 +173,11 @@ Through its investment arm ""Hassad Food"""
 439;Nickel Asia Corporation (NAC);Philippines;Stock-exchange listed company;https://nickelasia.com/;;"Nickel Asia Corporation (NAC) is a diversified natural resources development company in the Philippines, comprising six operating and two exploratory mines and interests in the country's only two high-pressure acid leach (HPAL) plants and in a renewable energy subsidiary.
 
 PSE Stock Code: NIKL"
-441;AgriNurture Inc. (ANI);Philippines;Stock-exchange listed company;;;In 2011 Black River Capital Partners Food Fund Holdings Pte. Ltd., a wholly owned subsidiary of Black River Capital Partners Fund LP, a fund managed by the private equity arm of Cargill, has acquired a 28.11% stake in AgriNurture, Inc. (ANI).
+441;AgriNurture Inc. (ANI);Philippines;Stock-exchange listed company;https://www.facebook.com/AgriNurture/;;"AgriNurture, Inc. (ANI) was incorporated on February 4, 1997 and started its business operations in the same year as an importer, trader, and fabricator of post-harvest agricultural machineries intended to improve the productivity as well as increase the income of Filipino farmers. Formerly known as Mabuhay 2000 Enterprises, Inc., ANI was the first to bring into the Philippine market the ""Mega-Sun"" brand of grain dryers and thereafter established itself as one of the more reliable local suppliers and manufacturers of conveyor systems and other rice mill equipment.
+
+ANI eventually diversified into other various agro-commercial businesses, specifically focusing on the export trading of Philippine carabao mangoes as its main revenue stream. At present, ANI supplies other home-grown fruits such as bananas and pineapples to customers in Hong Kong, Mainland China, the Middle East, and different European regions.
+
+ANI ventured into the importation and trading of rice in the first quarter of 2015 and has since then participated in the rice importation program for the private sector on the National Food Authority.Currently, the Company conducts its business through operating divisions and wholly-owned or majority-owned subsidiaries. The Philippine operations group is organized into three business units, namely export, local distribution, and retail and franchising. Meanwhile, the foreign operations group is principally engaged in fruits and vegetables trading in Hong Kong and China."
 442;Far Eastern Agricultural Investment Corporation (FEAICO);Saudi Arabia;Private company;;;FEAICO was established by the Saudi Arabia-based Al-Rajhi Group to produce food on around 78,000 hectare land in Mindanao, along with its local partner Aztropex.
 448;Tabuk Agricultural Development Company (TADCO);Saudi Arabia;Stock-exchange listed company;;;
 453;Bronzeoak Group;United Kingdom of Great Britain and Northern Ireland;Private company;;;
@@ -170,7 +188,7 @@ PSE Stock Code: NIKL"
 463;Leyte Agri Corporation;Philippines;Private company;;;
 464;OceanaGold Corporation;Australia;Stock-exchange listed company;;;
 467;Curcas Energy Australia;Australia;Private company;;;
-478;Biosystems Co. Ltd;Republic of Korea;Private company;;;
+478;Biosystems Co. Ltd;Republic of Korea;Private company;;;In Bohol, also located in the Visayas Region, a Korean company called Biosystems, Co. Ltd., has entered into a joint venture agreement with the Provincial Government of Bohol to develop more than 100,000 hectares of municipal waters for seaweed production for biofuel.
 480;City Government of Taguig;Philippines;State-/government (owned) company;;;
 486;Al Salam Bank-Bahrain (B.S.C.);Bahrain;Investment fund;;;
 492;Government of Kuwait;Kuwait;State-/government (owned) company;;;
@@ -187,7 +205,7 @@ PSE Stock Code: NIKL"
 520;Vietnamese State;Vietnam;State-/government (owned) company;;;
 526;Sojitz Group;Japan;Stock-exchange listed company;;;See http://www.longduc-ip.com/en/outline/index.html
 529;Honda;Japan;State-/government (owned) company;;;
-530;Vinacomin;Vietnam;State-/government (owned) company;;;
+530;Vietnam National Coal-Mineral Industries Group;Vietnam;State-/government (owned) company;https://vinacomin.vn/vi;;Vinacomin, the Vietnam National Coal-Mineral Industries Group, is a state owned holding company called which was established in 2005 through the merger of Vietnam National Coal Corp. (Vinacoal), which operates all the state-owned coal mining and coal processing companies and the Vietnam National Minerals Corp. (VIMICO), which controls all stated-owned nonferrous minerals mining and processing companies.
 532;Abu Dhabi Fund for Development;United Arab Emirates;State-/government (owned) company;;;
 540;Unnamed investor 109;India;;;;
 541;Mundra Port and Special Economic Zone Ltd. (MPSEZL);India;Private company;;;
@@ -760,7 +778,7 @@ Source: http://www.crusaderresources.com/investor-relations/annual-reports-prese
 1875;Bhati Bangla Agrotec;Bangladesh;;;;owned by Al Falah Group
 1876;Fuel Ethanol and Agricultural Plantation;South Africa;;;;Upon start of operations, farmers are expected to also own shares in the ethanol plant.
 1877;Yoma Strategic Holdings;Singapore;Private company;;;"acts throug also Singapore based subsidiary named ""Plantation Resources Pte Ltd (PRPL)"""
-1879;New Britain Palm Oil Limitted (NBPOL);Papua New Guinea;Private company;https://www.nbpol.com/;;New Britain Palm Oil Limited (NBPOL) is a vertically integrated producer of sustainable palm oil, with operations primarily in Papua New Guinea and the Solomon Islands. They manage plantations, operate processing facilities, and produce various palm oil products, including crude palm oil, palm kernel oil, and palm kernel expeller.
+1879;New Britain Palm Oil Limited (NBPOL);Papua New Guinea;Private company;https://www.nbpol.com/;;New Britain Palm Oil Limited (NBPOL) is a vertically integrated producer of sustainable palm oil, with operations primarily in Papua New Guinea and the Solomon Islands. They manage plantations, operate processing facilities, and produce various palm oil products, including crude palm oil, palm kernel oil, and palm kernel expeller.
 1880;Changhae Ethanol Co., Ltd.;Korea, Dem. People's Rep.;Stock-exchange listed company;https://chethanol.com/homee/;;Changhae Ethanol Co., Ltd. engages in the production of pure wine bioethanol by using crops including sugar cane, tapioca, rice, and barley. The company was originally named Bohae Industrial Ltd. before changing its name to Changhae Ethanol Co., Ltd.
 1881;MBf Holdings Berhad;Malaysia;Stock-exchange listed company;;;
 1882;Piet Kemp;South Africa;Individual entrepreneur;;;
@@ -913,8 +931,7 @@ Zhipin Youxian Gongsi"
 2114;Clean Biofuel International PTE Ltd;Singapore;Private company;;;Clean Biofuel International PTE Ltd invests in Indonesia through its Indonesian subsidiary PT. Inti Global Laksana
 2115;Parent Company of Unigreen Resource Co., Ltd;Singapore;Private company;;;Official company name was unavailable, Chua Kwa Seng, the owner of Unigreen, a Singaporean company
 2117;So Nguon Group Company;Cambodia;Private company;;;
-2119;IOI Group;Malaysia;Stock-exchange listed company;;;"IOI holds its stake in Bumitama Agri Ltd via Lynwood Capital Resources Pte Ltd and Oakridge Investments
-Pte Ltd."
+2119;IOI Corporation Berhad;Malaysia;Stock-exchange listed company;https://www.ioigroup.com/;;IOI Corporation Berhad, commonly referred to as IOI, was incorporated on 31 October 1969 as Industrial Oxygen Incorporated Sdn Bhd. IOI is one of Malaysia's biggest conglomerates. It ventured into oil palm plantations in 1983, followed by property development in 1984 and refineries in 1997. IOI was listed on the Kuala Lumpur Stock Exchange (KLSE) and trading as MYX: 1961 – now known as Bursa Malaysia – in 1980.
 2120;Williamson Magor & Co. Limited;India;Private company;;;
 2123;Renaissance Group;Russian Federation;Investment fund;;;
 2124;Development Trust of Zimbabwe;Zimbabwe;Other;;;"Formed by Zimbabwe African Peoples
@@ -930,7 +947,7 @@ Miro Forestry is an independent Cayman Islands incorporated private limited comp
 2141;Boustead Holdings Berhad;Malaysia;Stock-exchange listed company;;;
 2142;Indus Basin Holding Ltd.;Pakistan;Private company;;;Indus Basin Holding is a Member of the Aspen Network of Development Entrepreneurs (ANDE), a global network of organizations that invest money and expertise to propel entrepreneurship in emerging markets. 
 2145;Khon Kaen Sugar Industry Public Company Limited (KSL Group);Thailand;Stock-exchange listed company;https://www.kslgroup.com/index.php/en/;https://opencorporates.com/companies/th/0107547000214;
-2149;CCV Co., Ltd;Cambodia;Private company;;https://opencorporates.com/companies/kh/00015358;
+2149;CCV Co., Ltd;Cambodia;Private company;;https://opencorporates.com/companies/kh/00015358;Holds a 5,730-hectare acacia concession in Santuk District, Kampong Thom Province, Cambodia
 2155;Carlos Casado;Argentina;Individual entrepreneur;;;
 2156;Unknown (#158291);Vietnam;;;;only nationality of director is given
 2161;CHHUN HONG GROUP;Cambodia;Private company;;;
@@ -1026,7 +1043,7 @@ Group Co. Ltd"
 2319;Mong Reththy;Cambodia;Individual entrepreneur;;;
 2321;Unknown (#158502);China;;;;Shareholders: China 100% 
 2322;Ve Wong Corporation;China;Stock-exchange listed company;;;Taiwan based. Listed on the Taiwan stock-exchange.
-2329;Goodhope Asia Holdings Ltd;Singapore;Private company;;;
+2329;Goodhope Asia Holdings Ltd;Singapore;Private company;https://goodhopeholdings.com;;In 2008, Goodhope Asia Holdings Ltd. was incorporated in Singapore to consolidate and regionalize Carson Cumberbatch's asset base. By 2010, more than 50,000 hectares of the land had been planted.
 2330;HuaYue Group Co. Ltd.;China;Private company;;;
 2331;Qube Lanka Leisure Properties Pvt Ltd;India;Private company;;;
 2333;Unknown (#158515);China;;;;shareholders
@@ -3117,7 +3134,9 @@ Owners are identified as Francis Enrico ""Eric"" Gutierrez identified as a key o
 35183;Bronzeoak Philippines Inc.;Philippines;Private company;https://www.bronzeoakph.com/background.html;;Lead developer of the biomass projects. Bronzeoak PH specializes in renewable project development, finance, and management. It was established by the Zabaleta family (Negros agribusiness) and Bronzeoak Ltd (UK). Provided project development services, local management, and likely some equity investment (land, initial funds).
 35189;Unknown (Highlands Development Cooperative);Philippines;Private company;;;
 35190;Unknown (Leyte Agri Corporation, Praj Industries Ltd);Philippines;Private company;;;
-35197;ECO Global Bio-Oils Inc;Philippines;Private company;;;
+35197;ECO Global Bio-Oils Inc. (EGBO);Philippines;Private company;;;"The company was established for the purpose of recognizing that the key to success in the biodiesel business lies in the economical and stable securing of vegetable oils. In particular, it plans to engage in the cultivation and production of various vegetable oil raw materials, including Jatropha, which has recently garnered global attention as a new raw material  resource.
+
+EGBO plans to supply over 500,000 tons of vegetable oil in the future by securing various sources, including Jatropha plantations."
 35201;MacroAsia Corporation;Philippines;Stock-exchange listed company;https://macroasiacorp.com/;;MacroAsia Corporation is a leading provider of aviation-related support services in the Philippines. Its major business segments derive income from aircraft maintenance, repair and overhaul (MRO), food services (airline and institutional catering), gateway services (ground handling), property development and leases (ecozone operations) and water concessions/utility.
 35202;Unknown (Biosystems Co. Ltd);Philippines;Private company;;;
 35203;JLV Shrimp Farm;Philippines;Private company;;;
@@ -4049,22 +4068,24 @@ Legal Entities Registry under NUEL 100064340 company named ATFC Mozambique Madei
 37017;Tay Ninh Kratie Sugar Company Limited;Cambodia;Private company;;;
 37018;Think Biotech (Cambodia) Co., Ltd.;Cambodia;Private company;;;Company originates from Korea with a local branch working on logging concessions in Cambodia
 37021;PT Agrajaya Baktitama;Indonesia;Private company;;;PT Agrajaya Baktitama holds a ~9,331-hectare palm oil concession in West Kalimantan, Indonesia.
-37022;PT Karya Makmur Sejahtera;Indonesia;Private company;;;
+37022;PT Karya Makmur Sejahtera (PT KMS);Indonesia;Private company;;;PT KMS operates an oil palm plantation in Central Kalimantan, Indonesia.
 37023;Timas Resources Ltd.;Cambodia;Private company;;;
 37026;PT Agro Wana Lestari;Indonesia;Private company;;;
-37027;PT Rim Capital;Indonesia;Private company;;;
-37028;PT Agro Bukit;Indonesia;Private company;;;
+37027;PT Rim Capital (PT RIM);Indonesia;Private company;;;PT Rim Capital operates a 3,933-hectare oil palm plantation in Indonesia.
+37028;PT Agro Bukit;Indonesia;Private company;;;PT Agro Bukit is a palm oil company from Indonesia. Its headquarters is in Sampit, Central Kalimantan.
 37030;PT Sumber Hasil Prima;Indonesia;Private company;;;
 37031;Union Develoment Group Co., Ltd;Cambodia;Private company;;;
 37032;Vietnam (Kampuchea) Economy Trade And Industry Company Limited (VKETI Rubber Company Ltd.);Cambodia;Private company;https://locninhrubber.vn/gioi-thieu/don-vi-truc-thuoc/cong-ty-viet-nam-campuchia-economic-tracde-and-industry-vketi-co.ltd.html;;Also known as: Vietnam Kampuchia Economy, Trade and Industry Company Ltd. (VKETI) Co. Ltd or also referred to as Cong Ty TNHH MTV Cao Su VKETI
-37033;PT Sinar Sawit Andalan;Indonesia;Private company;;;
-37035;PT Nabire Baru;Indonesia;Private company;;;
+37033;PT Sinar Sawit Andalan (PT SSA);Indonesia;Private company;;;PT Sinar Sawit Andalan (PT SSA) operates a palm oil concession in the districts of Serawai and Ambalau in West Kalimantan Province, Indonesia.
+37035;PT Nabire Baru (PT NB);Indonesia;Private company;;;PT Nabire Baru, a subsidiary of Goodhope Asia Holdings Ltd., operates an oil palm plantation in the Yaro and Yaur districts of Papua, Indonesia, under Right of Cultivation (HGU) certificates covering a total of 14,524.67 hectares.
 37036;Great Field (Cambodia) International Ltd.;Cambodia;Private company;;;
 37037;Yellow Field (Cambodia) International Limited;Cambodia;Private company;;;
 37038;PT Batu Mas Sejahtera;Indonesia;Private company;;;
 37040;PT Plasma Nutfah Malind Papua;Indonesia;Private company;;;Officially set up in 2005, PT Plasma Nutfah Marind Papua is a forestry company that wants to produce wood chips in Merauke.
 37045;Latin American Minerals INC.;Paraguay;Private company;;;
-37049;PT Sepanjang Intisurya Mulia (PT SISM);Indonesia;Private company;;;
+37049;PT Sepanjang Intisurya Mulia (PT SISM);Indonesia;Private company;;;"PT Sepanjang Intisurya Mulia (PT SISM) is a company operating oil palm plantations in the area of West Kalimantan Province. In its operations, the company adhered to government policies, which applies to production, environment and social economy. The company’s commitment is to construct its own palm oil plantation, maintain harmonious relationship with the local communities and contribute to the economic livelihood of the local communities by developing plasma scheme. 
+
+PT SISM holds an HGU covering 14,261.26 in Ketapang Regency, West Kalimantan, Indonesia."
 37060;Unknown (Nadec);Sudan;Private company;;;
 37061;Unknown (Abu Dhabi Fund for Development, in Sudan, 37061);Sudan;Private company;;;
 37067;Concord Agriculture;South Sudan;Private company;;;
@@ -4092,7 +4113,12 @@ Legal Entities Registry under NUEL 100064340 company named ATFC Mozambique Madei
 37099;PT Karya Kencana Sentosa Tiga (KKST);Indonesia;Private company;;;
 37100;Golden Veroleum (Liberia) inc.;Liberia;Private company;https://goldenveroleumliberia.com/;;Golden Veroleum Liberia (GVL) is Liberia's largest palm oil company. GVL started its operations in Liberia in 2010, when it was granted a 65 year concession by the Liberian government.
 37101;PT Kahayan Agro Plantation (PT KAP);Indonesia;Private company;;;PT Kahayan Agro Plantation (PT KAP) is a member of the Anglo Eastern Plantation Group, focused on sustainable palm oil development in Central Kalimantan, Indonesia. The company operates in Gunung Mas Regency, with a concession area of 17,500 hectares
-37103;PT Citra Niaga Perkasa;Indonesia;Private company;;;
+37103;PT Citra Niaga Perkasa (PT CNP);Indonesia;Private company;;;"PT. Citra Niaga Perkasa is a company engaged in oil palm plantations and processing
+are located in the Landak Regency, West Kalimantan Province. 
+
+In 2012, Felda Global Ventures Holdings Sdn Bhd acquired a 95% equity interest in PT CNP, which held land in West Kalimantan for oil palm plantation development. In 2023, FGVH divested its stake in PT CNP, citing continuing losses attributed to high production costs, the plantation's young age profile, and disruptions to planting activities.
+
+PT CNP appears to remain operational, with recent satellite imagery indicating ongoing plantation activities. However, its current ownership remains unclear following FGVH's divestment."
 37106;Akewa Group of Companies (Liberia) Incorporated;Liberia;Private company;http://akewagroup.com/;;Incorporated in 2010.
 37107;PT Anugrah Kembang Sawit Sejahtera;Indonesia;Private company;;;
 37108;Trurich Resources Sdn. Bhd.;Malaysia;Private company;;;Trurich is a 50:50 joint venture between Lembaga Tabung Haji (“LTH”) and FGV. Trurich owns and manages 42,000ha of oil palm plantations in north and central Kalimantan.
@@ -4100,7 +4126,7 @@ Legal Entities Registry under NUEL 100064340 company named ATFC Mozambique Madei
 37110;PT Usaha Kaltim Mandiri;Indonesia;Private company;;;
 37111;PT Gemareksa Mekarsari;Indonesia;Private company;;;
 37112;PT Satria Hupasarana;Indonesia;Private company;;;
-37113;PT Citra Ganda Utama;Indonesia;Private company;;;
+37113;PT Citra Ganda Utama;Indonesia;Private company;;;PT. Citra Ganda Utama was established in 1982 in Medan. The purpose of establishing the company was to engage in the oil palm plantation business, located in Bukit Angkob Village, Rantau Panjang/Peureulak District, East Aceh, Nanggroe Aceh Darussalam Province. The company was also expected to be able to engage in other business activities in accordance with the potential of its resources that could be developed.
 37117;PT Indonesia Plantations Synergy (PT IPS);Indonesia;Private company;;;PT Indonesia Plantations Synergy (PT IPS) is a subsidiary of the KLK Group, located in Sangkulirang District, Kutai Timur Regency, East Kalimantan, Indonesia. The company focuses on sustainable palm oil production, holding a registered RSPO (Roundtable on Sustainable Palm Oil) number.
 37118;PT Sinergi Agro Industri (PT SAI);Indonesia;Private company;;;
 37119;PT. Prima Alumga;Indonesia;Private company;;;
@@ -4136,7 +4162,7 @@ Legal Entities Registry under NUEL 100064340 company named ATFC Mozambique Madei
 37181;PT Farinda Bersaudara;Indonesia;Private company;;;
 37182;PT Laras Internusa (PT LIN);Indonesia;Private company;;;PT Laras Internusa is also associated with the Laras Estate plantation, which is part of PT Andalas Agro Industri, a subsidiary of TSH Resources Berhad. The estate is located in the Pasaman Barat District of West Sumatra, Indonesia.
 37183;PT Teguh Swakarsa Sejahtera;Indonesia;Private company;;;
-37185;PT Bulungan Citra Agro Persada;Indonesia;Private company;;;
+37185;PT Bulungan Citra Agro Persada (PT BCAP);Indonesia;Private company;;;PT BCAP operates an oil palm plantation in Kecamatan Tanjung Palas Timur, Kabupaten Bulungan Provinsi Kalimantan Timur
 37186;PT Mitra Jaya Cemerlang;Indonesia;Private company;;;
 37187;PT Munte Waniq Jaya Perkasa;Indonesia;Private company;;;
 37188;PT Bumi Sawit Sukses Pratama;Indonesia;Private company;;;
@@ -4154,17 +4180,21 @@ Legal Entities Registry under NUEL 100064340 company named ATFC Mozambique Madei
 37213;PT Gunung Sawit Selatan Lestari;Indonesia;Private company;;;
 37214;PT Pratama Palm Abadi;Indonesia;Private company;;;
 37215;PT Dapo Agro Makmur (PT DAM);Indonesia;Private company;https://ohb.com.my/business_page/business-segments;;
-37217;PT Graha Inti Jaya;Indonesia;Private company;;;
+37217;PT Graha Inti Jaya (PT GIJ);Indonesia;Private company;;;"PT GIJ, located in Manusup Village, Mantangai District, Kuala Kapuas Regency, Central Kalimantan, operates a mill associated with two nucleus estates, namely Manusup Estate and , Lamunti Estate, and one plasma estate. Manusup Estate covers 4,658.98 hectares divided into five divisions; Lamunti Estate covers 4,765.6 hectares, also divided into five divisions; and the Plasma Estate covers 2,166.2 hectares divided into three divisions. All fresh fruit bunches (FFB) produced by the nucleus and plasma estates are delivered to PT GIJ's mill.
+
+The permitting process for the establishment of PT GIJ was signed on Monday, April 20, 2009. Production operations at PT GIJ began on Tuesday, January 11, 2011, using fresh fruit bunches (FFB) as the primary raw material and producing crude palm oil (CPO) and palm kernels (PK)."
 37218;Société des Mines de Loulo SA (Loulo SA);Mali;Private company;;;
 37219;East Waii Oil Palm Limted;Papua New Guinea;Private company;;;
-37221;PT Rebinmas Jaya;Indonesia;Private company;;;
+37221;PT Rebinmas Jaya;Indonesia;Private company;;;"PT Rebinmas Jaya is located on Pulau Belitung, South of Sumatera, Indonesia. The company owns 3 oil palm estates, namely, Parit Gunung, Darul Makmur and Air Ruak with a combined area of approximately 14,500 hectares.
+
+PT Rebinmas Jaya is committed towards the protection of wildlife, the conservation of the environment and promotion of cooperation and the well-being of the various communities in and around the plantations."
 37222;PT First Borneo Plantations;Indonesia;Private company;;;
 37223;Norteak Maderas SA;Nicaragua;Private company;;;
 37224;Mocoa Ventures Ltd;Colombia;Private company;;https://empresas.portafolio.co/MOCOA-VENTURES-LTD.html;
 37226;Aura Minerals Inc (in Mexico);Mexico;Private company;;;
 37228;Alamos Gold Inc.;Mexico;Private company;;;
 37230;Sociêtê de Mines de Syama S.A.;Mali;Private company;;;
-37231;PT Mitra Aneka Rezeki;Indonesia;Private company;;;
+37231;PT Mitra Aneka Rezeki (PT MAR);Indonesia;Private company;;;PT Mitra Aneka Rejeki (PT MAR) is one of the subsidiaries of the PT Pasifik Agro Sejahtera (PT PAS) Group. The company operates under the Artha Graha Network, owned by Indonesian tycoon Tomy Winata. PT MAR holds Land Use Rights (HGU) covering 12,090.03 hectares. Its concession is spread across Air Putih, Ambawang, Kampung Baru, Pinang Dalam, and Pinang Luar villages in Kubu District, as well as Arus Deras and Sungai Deras villages in Teluk Pakedai District.
 37232;KPI Project;Indonesia;Private company;;;
 37233;PT Az Zhara;Indonesia;Private company;;;
 37234;Skywalker Global Resources Company (PNG) Limited;Papua New Guinea;Private company;;;Skywalker Global Resources Company (PNG) Limited's operations in Papua New Guinea (PNG) focus on mining woodland, constructing infrastructure (roads, housing, schools, and medical facilities), and improving the quality of life for local people in Nuku Maimai.
@@ -4194,14 +4224,14 @@ Legal Entities Registry under NUEL 100064340 company named ATFC Mozambique Madei
 37273;Comde Teak;South Sudan;Private company;;;
 37274;Ainbai-Elis Holding Limited;Papua New Guinea;Private company;;;
 37275;Urasir Resources Limited;Papua New Guinea;Private company;;;
-37276;PT Toton Usaha Mandiri;Indonesia;Private company;https://www.sipef.com/sipef-indonesia/about-pt-tolan-tiga-indonesia/north-sumatra/;;
+37276;PT Toton Usaha Mandiri (PT TUM);Indonesia;Private company;https://www.sipef.com/sipef-indonesia/about-pt-tolan-tiga-indonesia/north-sumatra/;;PT Toton Usaha Mandiri operates an oil palm plantation and refinery in North Sumatra, Indonesia, with SIPEF's website currently listing its planted area at 1,138 hectares with an average age of 17.29 yrs. It has been RSPO certified since 2015.
 37277;PT Mukomuko Agro Sejahtera;Indonesia;Private company;;;
-37278;PT Citra Sawit Mandiri;Indonesia;Private company;;;
-37279;PT Agro Kati Lama;Indonesia;Private company;;;
+37278;PT Citra Sawit Mandiri (PT CSM);Indonesia;Private company;;;PT Citra Sawit Mandiri (PT CSM) was established in 2007 and has since been operating an oil palm plantation in North Sumatra, Indonesia. According to SIPEF's website, 1,665 hectares of PT CSM's concession have already been cultivated with palm oil thus far.
+37279;PT Agro Kati Lama;Indonesia;Private company;;;Established in 2011 as a local branch of Luxembourg-based Jabelmalux SA, PT Agro Kati Lama  holds a license to operate more than 10,000 hectares of oil palm plantation in South Sumatra, Indonesia.
 37280;PT Agro Muko;Indonesia;Private company;;;
 37281;Koaru Resource Owners Company;Papua New Guinea;Private company;;;
 37282;PT Agro Muara Rupit (PT AMR);Indonesia;Private company;;;PT Agro Muara Rupit (PT AMR) is a subsidiary of SIPEF, a member of the RSPO.
-37283;PT Agro Rawas Ulu;Indonesia;Private company;;;
+37283;PT Agro Rawas Ulu;Indonesia;Private company;;;Established in 2011 as a local branch of Luxembourg-based and SIPEF direct subsidiary Jabelmalux SA, PT Agro Rawas Ulu holds a license to operate more than 5,000 hectares of oil palm plantation in Kabupaten Musi Rawas, Province of South Sumatra, Indonesia.
 37284;Ang Agro Forest Management Ltd;Papua New Guinea;Private company;;;
 37285;Unknown (Perilya);Dominican Republic;Private company;;;
 37286;Minera Panamá SA.;Panama;Private company;;;
@@ -4278,7 +4308,7 @@ Source: https://www.youtube.com/watch?v=nJMX7G9TAKw"
 37435;BDFC Ethiopia Industry PLC;Ethiopia;Private company;;;
 37436;Trukai Industries Limited;Papua New Guinea;Private company;http://www.trukai.com.pg/;;"According to the company website, it is ""33% owned by the people of Papua New Guinea through the Pacific Balanced Fund and its 40,000 national shareholders""."
 37438;Higaturu Oil Palm (HOP);Papua New Guinea;Private company;;;
-37440;Poliamba Limited;Papua New Guinea;Private company;;;
+37440;Poliamba Limited;Papua New Guinea;Private company;;;Poliamba Limited is primarily engaged in the cultivation of oil palm and processing of palm oil, palm kernel and palm kernel oil.
 37443;SAPH SA;Côte d'Ivoire;Private company;http://www.groupesifca.com/en/saph.php;;17.10% of the Société Africaine de Plantations d'Hévéas is listed on the Abijan stock exchange
 37444;La Société de Culture Bananière (SCB);Côte d'Ivoire;Private company;;;
 37445;SIPEF-CI SA;Côte d'Ivoire;Private company;;;
@@ -4419,7 +4449,7 @@ Wilmar International Ltd, Singapore"
 37635;Hevea Cameroun S.A. (Hevecam);Cameroon;Private company;;;Owned by Corrie MacColl, which was acquired by Halcyon Agri Corp in 2018. Halcyon is majority owned by Sinochem International. Corrie MacColl Plantations was previously called GMG Group
 37636;Sud-Cameroun Hevea S.A.;Cameroon;Private company;;;
 37638;Finlays Tea Estates Sri Lanka;Sri Lanka;Private company;;;
-37639;PT Bilah Plantindo;Indonesia;Private company;;;
+37639;PT Bilah Plantindo;Indonesia;Private company;;;PT Bilah Plantindo operates the Bilah Estates, one of the three estates belonging to the 7,000-hectare Pangkatan Group of Estates in Northern Sumatra.
 37641;PT Sembada Sennah Maju;Indonesia;Private company;;;
 37642;Socfin Agricultural Company Sierra Leone Ltd.;Sierra Leone;Private company;https://www.socfin.com/en/locations/sac;;
 37646;Guinee Energia S.A.;Guinea;Private company;;;
@@ -4586,7 +4616,9 @@ GSFF holds 83% of Chikweti (including credits), the remaining 17% belong to othe
 37910;Grupo de la Sierra;Uruguay;Private company;;;
 37911;Grupo Villa del Rosario;Uruguay;Private company;;;
 37913;Leonardo Marcel Núñez Correa;Uruguay;Private company;;;
-37915;Southern Forest Resources (SFR);Vietnam;Private company;https://southernforestresources.com/about/;;
+37915;SFR (Vietnam) Co. Ltd.;Vietnam;Private company;;;"SFR Vietnam specializes in wood processing. Logs/timber are purchased from nearby plantations and classified for a number of purposes: large-diameter logs/timber for furniture and interior decoration, and branches of log/timber for wood chip to be used for production of paper materials.
+
+SFR Vietnam has been exporting woodchips from Vietnam since 1990. Initially engaged solely in woodchip trading, the company later expanded into woodchip production."
 37916;D1 Oils Fuel Crops India Private Limited;India;Private company;;;
 37921;Unknown (Jiachuang Rubber Promotion Company Ltd.);Lao PDR;Private company;;;
 37923;Unknown (Taijiang);Lao PDR;Private company;;;
@@ -4716,7 +4748,7 @@ Dolefil manages the plantations, processing plants, and export operations in Min
 38102;Mission Biofuels India Pvt Limited;India;Private company;;;
 38104;PT Hijaupertiwi Indah Plantation (HPIP);Indonesia;Private company;;;"PT Hijaupertiwi Indah Plantation (HPIP), PT Cangkul Bumisubur and its subsidiary PT Pelangi Inti Pertiwi (collectively ""CBS"") hold 36,300 hectares of land bank in Indonesia. HPIP and CBS are subsidiaries of PT SIMP, which is a subsidiary of Indofood."
 38106;Unknown (First Pacific, in Indonesia, 38106);Indonesia;Private company;;;
-38107;PT Intimegah Bestari Pertiwi (PT IBP);Indonesia;Private company;;;
+38107;PT Intimegah Bestari Pertiwi (PT IBP);Indonesia;Private company;;;PT IBP operates a 10,000-hectare oil palm plantation in South Sumatra, Indonesia.
 38108;Turkwel sugar project;Kenya;Private company;;;
 38109;Inca One Resources - Canadian Mining SA.;Peru;Private company;;;
 38110;Minera Chinalco Perú S.A;Peru;Private company;;;
@@ -5537,7 +5569,7 @@ The official company name has not been found, this serves as a placeholder until
 39060;Austin Powder Argentina SA.;Argentina;Private company;;;
 39061;Palma Horqueta SA.;Argentina;Private company;;;
 39063;FGF Trapani SRL;Argentina;Private company;;;
-39064;Abra del Sol SRL.;Argentina;Private company;;;
+39064;Abra del Sol SRL;Argentina;Private company;;;
 39065;AJU SRL.;Argentina;Private company;;;
 39068;"""Unknown (Wei Yu Engineering)""";Vietnam;Private company;;;
 39070;Tekia SAS.;Colombia;Private company;;;
@@ -5988,8 +6020,10 @@ In 2016, the operating company (Parafiyivka-Progress Ltd) was terminated (Data s
 39546;Lan Werfeel Ltd.;Ukraine;Private company;;;
 39547;Yushkivtsi-Agro LLC;Ukraine;Private company;;;
 39548;Dolynka-Agro LLC;Ukraine;Private company;;;
-39549;Korytnya-Agro LLC;Ukraine;Private company;;;
-39550;Lukashivka&Co LLC;Ukraine;Private company;;;
+39549;Korytnya-Agro LLC;Ukraine;Private company;;;"National code - 34323969.
+Company was terminated right after the acquisition in 2018. The registered assignee of the company is Chorna Kamianka LLC (32837408)."
+39550;Lukashivka&Co LLC;Ukraine;Private company;;;"National code - 33609755.
+The company was terminated right after the acquisition in 2018. The registered assignee of the company is Chorna Kamianka LLC (32837408)."
 39552;Emprendimientos Aguas Blancas SA.;Argentina;Private company;;;
 39554;Cignetti Pedro Luis/ Cignetti, Jorge Ricardo;Argentina;Private company;;;
 39555;Unknown (Atta Miguel Gerala, in Argentina, 39555);Argentina;Private company;;;
@@ -6080,12 +6114,15 @@ Assignee is  Petrokorbivske LLC (code - 36383349)."
 In 2019 the Company was terminated due to the reorganization process. The registered assignee is Agrofirm Hliborob LLC (code - 30702633)."
 39636;Nyva LLC;Ukraine;Private company;;;
 39637;PE Chervonyans`ki agrarian investments;Ukraine;Private company;;;
-39638;Selyanska spilka named after Shevchenko LLC;Ukraine;Private company;;;The company is in the process of termination from 2019, but in 2020 there were 108 land lease agreements with the company
+39638;Selyanska spilka named after Shevchenko LLC;Ukraine;Private company;;;"National code - 03770494.
+The company was in the process of termination from 2019, but in 2020 there were 108 land lease agreements with the company.
+In 2019, the operating company was terminated. An assignee is Kalyna LLC, which is also in the process of dissolution."
 39639;Zolota Nyva LLC;Ukraine;Private company;;;
 39640;RSZ Agro LLC;Ukraine;Private company;;;
 39641;Myanmar Stark Prestige Plantation Co Ltd. (MSPP);Myanmar;Private company;https://mspp.com.mm/en/;;MSPP is incorporated for the purpose of oil palm plantation development, bringing in foreign investment, technology and establishing good agricultural practices (GAP).
 39642;Mongolia Energy Corporation Limited;Singapore;Stock-exchange listed company;https://www.mongolia-energy.com/;;
-39643;Lan-123 LLC;Ukraine;Private company;;;
+39643;Lan-123 LLC;Ukraine;Private company;;;"National code - 34072125.
+In 2018, the operating company was terminated. An assignee is Kalyna LLC, which is also in the process of dissolution."
 39644;PE Sosnyts`ki agrarni investytsii;Ukraine;Private company;;;"Code - 34817226
 History of beneficiaries:
 2016 - Ukrainian agricultural investments LLC (code - 33558346)
@@ -6094,7 +6131,7 @@ History of beneficiaries:
 39645;Kochubiy LLC;Ukraine;Private company;;;"Code - 33343764
 In 2019 the Company was terminated due to the reorganization process. The registered assignee is Agrofirm Hliborob LLC (code - 30702633)."
 39646;Mayak LLC;Ukraine;Private company;;;
-39647;Zlagoda LLC;Ukraine;Private company;;;
+39647;Zlagoda LLC;Ukraine;Private company;;;Was part of Kernel Group before 2021.
 39648;EGAT International Co., Ltd.;Myanmar;Private company;;;
 39649;Myanmar Royal Prestige Plantation Co., Ltd;Myanmar;Private company;;;
 39650;Enselco Agro LLC;Ukraine;Private company;;;National code ID 37083810
@@ -7919,7 +7956,7 @@ The beneficiary owner is Omelianenko Oksana Oleksandrivna."
 41492;Agrovista LLC;Ukraine;Private company;;;
 41493;Agrofirm Hliborob LLC;Ukraine;Private company;;;"USREOU (Ukrainian national code) code - 30702633. Joins the group ""Kernel"""
 41494;Restomon Limited;British Virgin Islands;;;;
-41495;Agropolis LLC;Ukraine;;;;
+41495;Agropolis LLC;Ukraine;Private company;;;National code - 30834410.
 41496;Villor Mining Corp.;Philippines;Private company;;;
 41497;UBS Marketing Corporation;Philippines;Private company;;;
 41498;Kernel Capital LLC;Ukraine;;;;
@@ -8920,7 +8957,7 @@ List of supplying chain (direct): PT Wilmar Nabati Indonesia, Balikpapan (Octobe
 42580;PT. Swadaya Mukti Prakarsa;Indonesia;Private company;;;
 42582;EI RANCH PTY LTD;Swaziland;Private company;;;
 42583;Stora Enso Lao Company Ltd;Lao PDR;Private company;;;
-42584;C.P. Vietnam Corporation;Vietnam;Private company;https://www.cp.com.vn/;https://opencorporates.com/companies/vn/0012301383;Charoen Pokphand subsidiary in Vietnam
+42584;C.P. Vietnam Corporation;Vietnam;Private company;https://www.cp.com.vn/;https://opencorporates.com/companies/vn/0012301383;C.P. Vietnam Corporation operates in the agriculture and food sector, following the integrated 3F closed-loop model: Feed (animal feed), Farm (livestock farming), and Food (food products) and is guided by the integration of sustainable development, traceability, and environmental responsibility across the entire value chain.
 42585;Cheikh Ibra Fall;;Private company;;;Senegalo-spanish
 42586;PT.  Agrokarya  Primalestari;Indonesia;Private company;;;
 42587;Indofood Agri Resources Ltd (IndoAgri);Singapore;Stock-exchange listed company;http://www.indofoodagri.com/;;Indofood Agri Resources Ltd. is an investment holding company and a subsidiary of Indofood Singapore Holdings Pte. Ltd. The company is listed on Singapore Exchange and the Frankfurt Stock Exchange.
@@ -9353,7 +9390,7 @@ Non-govt company"
 43008;Visa Power Limited;India;Private company;;;"""Visa Power Limited is a Public incorporated on 05 October 2005. It is classified as Non-govt company and is registered at Registrar of Companies, Kolkata. Its authorized share capital is Rs. 16,000,000,000 and its paid up capital is Rs. 4,062,749,180. It is inolved in Production , collection and distribution of electricity."""
 43009;Wuthelam Holdings Pte. Ltd;Singapore;Private company;;https://opencorporates.com/companies/sg/197702303G;Wuthelam Holdings is a closely held paint and coatings maker. Its founder, Mr Goh, 93, moved up this year to third place on Forbes' list of Singapore's richest as his net worth increased to US$14.8 billion from US$9.5 billion last year. (https://www.straitstimes.com/business/singapore-billionaires-firm-to-take-majority-stake-in-nippon-paint)
 43010;JOil (S) Pte Ltd;Singapore;Private company;http://www.joil.com.sg/Index;https://opencorporates.com/companies/sg/200817152Z;JOil is a joint venture company promoted by internationally renowned companies with a goal to develop commercial crops like Jatropha. The company has a subsidiary called JOil Africa Pte Ltd
-43011;Sales de Jujuy Pte Ltd;Singapore;Private company;https://salesdejujuy.com/;https://opencorporates.com/companies/sg/201201634R;
+43011;Sales de Jujuy Pte Ltd;Singapore;Private company;https://www.salesdejujuy.com/;;
 43013;BG Agro Agricultural Company;Bulgaria;Private company;;https://opencorporates.com/companies/bg/103609000;
 43014;JP Morgan Chase & Co;United States of America;Investment Bank;https://www.jpmorganchase.com/;;
 43015;J P Morgan Nominees Australia Pty Ltd;Australia;Private company;;https://opencorporates.com/companies/au/002899961;
@@ -9931,7 +9968,7 @@ Equity and/or financial support from Blue Stone Management, IFC, Dash Ventures, 
 43541;Alpha Litium;Canada;Stock-exchange listed company;;;
 43542;Unknown (Brazilian investors in Nigeria deal 8736);Brazil;;;;
 43543;Unknown (Brazilian investors in Nigeria);Nigeria;;;;
-43544;Lithium Argentina Corp.;Canada;Stock-exchange listed company;https://www.lithium-argentina.com;;
+43544;Lithium Argentina Corp.;Swaziland;Stock-exchange listed company;https://www.lithium-argentina.com;;
 43546;Minera Exar  S.A.;Argentina;Private company;https://www.mineraexar.com.ar/;;
 43547;Serve Investments;;;;;Serve Investments has been leasing the Shitemo government irrigation project for five years, and it has been growing and harvesting wheat and maize along with other horticulture crops - but they are now going to leave the farm end of this month when their lease comes to an end.
 43548;Branch of JSC Ilim Group in Koryazhma Region;Russian Federation;;;;
@@ -10632,6 +10669,7 @@ La excelencia de nuestros recursos humanos, el comportamiento ético y responsab
 44280;Malyhina Tetiana;Russian Federation;Individual entrepreneur;;;
 44281;SMG S.R.L.;Argentina;Private company;;;
 44283;CENTAUR RESOURCES P.G. S.A.S;Argentina;Private company;;;
+44284;Arena Minerals Inc.;Canada;Stock-exchange listed company;;;
 44285;Hanaq Argentina S.A.;Argentina;Private company;;;
 44286;Hanaq Group;China;Stock-exchange listed company;https://hanaqgroup.com;;
 44289;Rio Sava Exploration d.o.o;Serbia;Private company;https://www.riotinto.com/en;;
@@ -12039,7 +12077,7 @@ Chief Executive Officer and Chief Financial Officer: Upmanyu Misra"
 46186;Bishkek Solar LLC;Kyrgyz Republic;Private company;https://www.facebook.com/p/Bishkek-Solar-100073711572622/?_rdr;;
 46187;Sarrai Group Ltd;Uganda;Private company;;;
 46188;Grupo Progresso;Brazil;Private company;https://www.grupoprogresso.agr.br/;;
-46191;Lithium Argentina Corp.;Canada;Private equity firm;https://www.lithium-argentina.com/;;
+46191;Lithium Argentina Corp.;Canada;Stock-exchange listed company;https://www.lithium-argentina.com/;;
 46192;Super Energy Corporation (Vietnam);Vietnam;Private company;https://supercorp.vn/;;In 2017, Super Energy Corporation expanded its investment in Vietnam’s green energy industry, namely, wind power and solar power, with the aim of dominating the domestic renewable energy market and becoming the leading manufacturer in ASEAN, while pursuing sustainable development, and guaranteeing a clean and green environment. The Corporation has developed 09 solar power projects and 05 wind power projects, covering  the South and Central Highlands, so far, contributing to an increase in the percentage of renewable energy-derived power in overall power industry of Vietnam.
 46194;Oriv Windpark LTD;Ukraine;Private company;https://www.owes.com.ua/;;National ID 38057121
 46195;IVENA LIMITED;Cyprus;Private company;;;
@@ -13427,6 +13465,7 @@ Shwe Taung Group was formerly known as Olympic Construction Company, and was ren
 47757;Nam Theun 2 Power Company (NTPC);Lao PDR;Semi state-owned company;https://www.namtheun2.com/;;"Nam Theun 2 Power Company Limited (NTPC) is the entity set up to build and operate the Nam Theun 2 Hydropower Project in Khaommouane Province in Laos.
 
 The parent company: EDF International (France), EGCO (Thailand), Lao Holding State Enterprise (Laos)"
+47758;Reforestadora Andina S.A.;Colombia;Private company;;;
 47759;Pak Beng Power Co., Ltd. (PBPC);Lao PDR;Private company;https://www.pakbengpower.com/en/index.php;;Pak Beng is now jointly developed by China Datang Overseas Investment Co., Ltd. holding 51% of the shares, and a Thai company, Gulf Energy Development Public Co., Ltd. holding 49% of the shares under their joint venture, Pak Beng Power Co., Ltd. (PBPC) registered in Lao PDR.
 47760;Pak Lay Power Company Limited;Lao PDR;Private company;https://www.paklaypower.com/en/index.php;;PAK LAY POWER CO., LTD is a registered company in the Lao PDR entered the concession agreement with Lao government to construct and operate the Pak Lay Hydropower Project. The project is using Run-of-River technology and sits 241 kilometers upstream of Vientiane, the capital city of Lao PDR.
 47761;Datang (Lao) Sanakham Hydropower Co. Ltd;Lao PDR;Semi state-owned company;;;The 684 MW Sanakham Hydropower Project in Laos is a proposed run-of-the-river Mekong mainstream dam to be developed by a subsidiary of Datang International Power Generation Co. (81%)—which, in turn, is a subsidiary of China Datang Corporation, one of five state-owned large-scale power generation enterprises in China—and the Laos government (19%).
@@ -13578,6 +13617,7 @@ The MPSA’s that were assigned to MMC are Mineral Production Sharing Agreement 
 47923;OBELISK SOLAR POWER SAE;Egypt, Arab Rep.;Private company;;;
 47925;AMATA Corporation Public Company Limited (AMATA);Thailand;Stock-exchange listed company;https://amata.com/;;"Amata Corporation PCL is a leading Southeast Asian industrial estate developer, established in 1989 and listed on the Stock Exchange of Thailand (SET) since 1997. The company specializes in planning, developing, and managing integrated ""smart and eco"" cities in Thailand and Vietnam, hosting over 1,500 global tenants."
 47926;Andriyuk Oleksandr Moiseyovych;Ukraine;Individual entrepreneur;;;
+47929;Export Import Bank of India (INEXIM);India;Bilateral Development Bank / Development Finance Institution;https://www.eximbankindia.in/;;The Export-Import Bank of India (INDIA EXIM BANK) is a specialised financial institution in India that was established in 1982. The bank's primary function is to finance, facilitate and promote India's international trade. It is owned by the Government of India and operates as a statutory corporation. Its operations are governed by the Export-Import Bank of India Act, 1981.
 47932;JVA of Sekong Solar Farm;Lao PDR;Private company;;;This investor serves as a placeholder as the operating company for the sekong solar farm is still unclear
 47933;National Consulting Group Co., Ltd. (NCG);Lao PDR;Private company;;;The National Consulting Group Sole Company (often cited as The National Consulting Group Co., Ltd.) is a Laos-based firm known for partnering with the government and international partners on renewable energy projects, specifically solar power developments aiming to advance green energy in Lao PDR
 47934;Thepvongsa Power Company Limited;Lao PDR;Private company;;;Thepvongsa Power Company Limited is a Laos-based entity involved in renewable energy development, notably collaborating with Vietnamese firms on solar power projects. The company has been associated with large-scale solar developments in the Sekong province of Laos, acting as a developer or partner.
@@ -13596,8 +13636,12 @@ The MPSA’s that were assigned to MMC are Mineral Production Sharing Agreement 
 47951;Oromia Mining Share Company;Ethiopia;State-/government (owned) company;;;
 47952;Abyssian metals limited(AML);Australia;Stock-exchange listed company;;;AML is a public limited company incorporated in Australia.
 47954;N&G Investment and Development Joint Stock Company (N&G Corporation);Vietnam;Private company;;;N&G Investment and Development Corporation, a subsidiary of 100% Vietnamese-owned N&G Group, developed the South Hanoi Supporting Industry Park (HANSSIP), the first industrial park in Vietnam's supporting industry sector.
+47955;N&G Group Joint Stock Company;Vietnam;Private company;https://nggroup.vn;;"N&G Group – Joint Stock Company was formed and developed by a group of people working and studying in Eastern Europe since the 90s of the last century, the predecessor was the HAKMOT Cultural - Tourism - Trade Organization Company established in Moscow in 1991. HAKMOT has contributed a lot to the cultural - trade activities of Vietnam and the Soviet Union.
+
+Returning to Vietnam, the group of shareholders of HAKMOT company together developed the N&G ecosystem, focusing on developing a chain of new-generation industrial parks & urban areas in provinces and cities of Vietnam, investing in renewable energy and promoting cooperation in the production of products in the fields of supporting industry, high technology."
 47956;Vietnam Rubber Industrial Zone and Urban Development Joint Stock Company;Vietnam;Private company;;;Vietnam Rubber Industrial Zone and Urban Development Joint Stock Company is a member company of Vietnam Rubber Group (VRG). The company has been established since 2005 with the purpose of developing and managing the infrastructure of Cong Hoa Industrial Park in Chi Linh city, Hai Duong Province.
 47957;Shinec Joint Stock Company;Vietnam;Private company;https://shinec.com.vn/en/;;Shinec Joint Stock Company was established in 2001, is one of the pioneering enterprises in Vietnam in the field of developing ecological industrial parks, associated with the vision of sustainability and circular economy. Over 20 years of establishment and development, Shinec has built modern industrial projects, integrating green space and renewable energy solutions, creating an ideal business environment for enterprises.
+47958;Le Trach Infrastructure Development Co., Ltd.;China;Private company;;;Le Trach Infrastructure Development Co., Ltd. (Taiwan) has been managing Nam Pho Yen Industrial Park's Zone A since 2007 and Zone C since 2013.
 47959;Krolevetsky Feed Mill LLC;Ukraine;Private company;;;National code: 00686279
 47960;Phúc Lộc Industrial Park Investment Development Corporation;Vietnam;Private company;https://phuclocidc.com/;;"PHUC LOC INDUSTRIAL INVESTMENT DEVELOPMENT CORPORATION (PHUCLOC IDC) a member of Phuc Loc Group is one of the most successful and prestige enterprise in Vietnam in the field of investment and development the infrastructure of Industrial Parks in Vietnam. At present, PHUCLOC IDC is conducting research, survey, plan and develop many Industrial Parks stretched from the North to the South of Vietnam with total area over 3,000 ha.
 
@@ -13622,19 +13666,21 @@ Dung Quat 2 Industrial Park: 780 ha"
 
           * Period 2015 - Present: A period of continued stable growth and development, ensuring employment for workers and making a significant contribution to the state budget. Focusing resources and orienting production and business towards core industries. Continuously developing internal strengths and improving governance and management to adapt promptly to changing domestic and international factors."
 47963;Hong Yeung Vietnam One Member Co., Ltd.;Vietnam;Private company;;;Hong Yeung Vietnam One Member Co., Ltd. is a 100% foreign-invested enterprise, established by Hong Yeung International Co., Ltd. (Hong Kong, China) under Investment Certificate No. 353043000008 issued by the Management Board of Nhơn Hội Economic Zone on February 8, 2007, to implement, manage, and operate the infrastructure development and business project of Nhơn Hội Industrial Park – Zone B, within Nhơn Hội Economic Zone.
+47964;Hong Yeung International Co., Ltd.;China, Hong Kong Special Administrative Region;Private company;;;
 47965;HBC Investment and Services Join Stock Company;Vietnam;Private company;;;HBC Investment and Services Joint Stock Company, based in Quy Nhon City, has been operating since December 31, 2007, and is primarily engaged in real estate. The company was granted a license to develop the 228-hectare Nhon Hoi Industrial Park Zone C, located in Nhơn Hội Commune, Quy Nhon City.
 47966;Ha Tinh Province Economic Zone Management Board;Vietnam;Government institution;;;The board is responsible for planning Hạ Vàng Industrial Park in Can Lộc Commune, which, once operational, is expected to promote industrial development in the area and increase revenue for the local and surrounding communities.
 47967;MHP-BAFFALO LLC;Ukraine;Private company;;;
 47968;MHP Zernoproduct Lypivka LLC;Ukraine;Private company;;;The company was founded in 2006.
 47969;Oril-Leader PJSC;Ukraine;Private company;;;The identification code is 24426809.
 47970;Myronivska Pticefabrika PJSC;Ukraine;Private company;;;Identification code - 30830662.
-47973;Southern Copper Coperation;Peru;Stock-exchange listed company;https://southerncoppercorp.com/;;
+47973;Southern Peru Copper Corporation;Peru;Stock-exchange listed company;https://southerncoppercorp.com/;;
 47976;Jing Zoung Tian Co. Ltd.;Cambodia;Private company;;;
 47978;Yunnan Provincial Overseas Investment Company Limited (YOIC);China;State-/government (owned) company;;;Yunnan Provincial Overseas Investment Company Limited (YOIC) is a Chinese enterprise primarily engaged in leasing, business services, and organization management. It frequently operates within the context of overseas investment, strategic partnerships, and infrastructure development, notably holding a 75% stake in the Vientiane Saysettha Development Zone joint venture in Laos
 47979;Yunnan Construction and Investment Holding Group Company Limited (YCIH);China;State-/government (owned) company;https://en.yn2an.cn/;;Yunnan Construction and Investment Holding Group Co., Ltd. (YCIH) is a major state-owned conglomerate in China (established 1951) specializing in infrastructure construction, real estate, and investment. Owned by the Yunnan provincial government, YCIH operates widely across China, South/Southeast Asia, and Africa, with a strong focus on large-scale development projects.
 47980;Beijing Platinum World Technology Development;China;State-/government (owned) company;;;Beijing Platinum World Technology Development is a Chinese state-owned entity involved in rare earth mining, primarily known for its 55% stake in a joint venture in Laos that caused a significant chemical leak.
 47981;Phadang Hungheuang Huaphan Mining Sole Company;Lao PDR;State-/government (owned) company;;;Phadang Hungheuang Huaphan Mining Sole Company is a Lao state-owned entity involved in a joint venture with Chinese firm Beijing Platinum World Technology Development for large-scale rare earth mining in Houaphanh Province, Laos.
 47982;Tianjin Huakan Group Co., Ltd;China;State-/government (owned) company;;;Tianjin Huakan Group Co., Ltd. is a large state-owned Chinese enterprise specializing in mineral resource exploration, geological surveying, engineering construction, and international trade, founded around 2005.
+47984;Andean Exploration Perú SAC;Peru;Private company;;;
 47985;Compagnie des mines d’uranium de Franceville (COMUF);France;Private company;;;
 47994;Volyn West Wind-3 LLC;Ukraine;Private company;;;National code: 43094275
 47995;Wind Solar Invest LLC;Ukraine;Private company;;;National code 45980208
@@ -13702,6 +13748,12 @@ The company have three subsidiares, namely: PT. Agra Beverindo, PT. Agra Cahaya 
 48076;TPC Power Holding Public Company Limited (TPCH);Thailand;Stock-exchange listed company;https://www.tpcpower.co.th/en/;;TPC Power Holding Public Company Limited (TPCH) is a Thailand-based holding company founded in 2012 that invests in, develops, and operates renewable energy power plants
 48078;Premium Nickel Resources Proprietary Limited;Botswana;Private company;https://www.pnr.co.bw/home/;;
 48081;Mangrove Conservation (SL) Limited;Sierra Leone;Private company;https://www.linkedin.com/company/mangrove-conservation-sierra-leone/;;
+48083;Joint Venture of Kenertec Co Ltd and Rattanak Stone Cambodia Development Company Ltd;Cambodia;Private company;;;In May 2008 Kenertec Co Ltd, a South Korean mining company, issued a press release claiming to have concluded a contract to take over 85 per cent of the Rovieng iron mine as a joint venture with Rattanak Stone.
+48084;Kenertec Co. Ltd.;Republic of Korea;Private company;;;"Of the many mining concessions in and around Prey Long, the largest belongs to Kenertec, a South Korean company which describes itself as “The leader of the environmental energy industry in the 21st century”. In 2008, Kenertec took over 85 per cent of an iron ore mine in Rovieng District, on the northern border of the Prey Long forest. The mine was previously under the control of the China National Machinery & Equipment Import & Export Corporation (a Chinese state-owned company), Pheapimex (one of Cambodia's most powerful companies, responsible for extremely destructive logging and plantation projects covering vast areas of Cambodia's forests) and the Rattanak Stone Cambodia Development Company (which is controlled by the Commander-in-Chief of the Cambodian Army, Pol Saroeun). The mine site is protected by soldiers, employed by Kenertec.
+
+Kenertec also has exploration rights for eight sites in Cambodia, covering a total area of 1,520 square kilometres, according to the company. Kenertec plans to mine copper, lead, zinc, iron, manganese, silica and jewels. The concession is to the north of Prey Long and overlaps a large area of the forest.
+
+Kenertec also has 60,000 hectares of economic land concessions covering what it calls “scrub-covered land”. Kenertec plans to plant rubber trees, cassava and jatropha. A biomass power plant is also planned. The concession area is six times the area allowed under Cambodia's land law."
 48085;Rewilding Company;United Kingdom of Great Britain and Northern Ireland;Private company;https://www.rewildingcompany.com/#;;The Rewilding Company (The Rewilding and Reforestation Company Limited) is headquartered in Mersham, Ashford, United Kingdom, while its primary nature-based restoration operations take place in Sierra Leone, West Africa.
 48087;Few & Far LLC;United States of America;Private company;https://www.fewandfarluvhondo.com/about;;
 48088;Blue Forest Technologies Ltd.;United Arab Emirates;Private company;https://blueforest.co/;;Blue Forest Technologies Ltd appears to be a UAE-based mangrove restoration and blue carbon developer. Its public profile says it works on mangrove projects in multiple countries, targets 2 million tons of CO2 annually by 2030, and says it returns 80% of net income to local communities.
@@ -13718,10 +13770,12 @@ In 2024-25, SAIL produced 33.78 MT iron ore, 0.59 MT coking coal, 0.84 MT therma
 48099;Baikal-Amur Mining Corporation JSC;Russian Federation;Private company;https://ao-bagk.ru/;;
 48100;DTEK Poltavska wind farm LLC;Ukraine;Private company;https://renewables.dtek.com/ir/;;Identification code - 42291130
 48101;Société Nouvelle des Phosphates du Togo (SNPT);Togo;State-/government (owned) company;https://snptogo.com/mine.php?lang=fr;;
+48102;Indrani Patnaik;India;Private company;;;Indrani Patnaik is the leaseholder of the 106.1127 hectares Unchabali Iron & Mn. Mines in Unchabali Village, Barbil Taluka, Keonjhar District, Odasha Province.
 48103;Norwegian Agency for Development Cooperation;Norway;Government institution;https://www.norad.no/en/;;
 48104;Udokan Copper LLC;Russian Federation;Private company;;;National code: 7536097029
 48105;USM Holdings Limited;British Virgin Islands;Private company;;;"Company number 13258552
 Due to the close ties between its principal shareholder and the Russian government, USM Holdings is currently subject to comprehensive international sanctions, including asset freezes imposed by the U.S. Department of the Treasury (OFAC) and the UK Foreign, Commonwealth & Development Office (FCDO)."
+48106;Essel Mining & Industries Limited (EMIL);India;Private company;https://www.esselmining.com/;;Since 1950, Essel Mining & Industries Limited (EMIL) has been a cornerstone of India's mining sector. It operates coal mining MDO and Noble Ferro Alloys (NFA). EMIL is also India's first private company to manage the Bhubaneswari Open Cast Project (OCP) - Odisha's largest coal mine.
 48107;OPJ Trading Private Limited;India;Private company;;;Incorporated in 2014, OPJ Trading Private Limited (OTPL) is a promoter investment company of Mr. Naveen Jindal, Chairman of Jindal Steel and Power Limited (JSPL) and his family. The board of directors of OTPL are Mr. Sarat Kishore Panda and Mr. Kapil Mantri. Both are nominees of the group.
 48108;Opelina Sustainable Services Private Limited;India;Private company;;;A promoter group of Jindal Steel Limited, composed of individuals and entities with equity shares of Jindal Steel Limited.
 48109;Siddeshwari Tradex Private Limited;India;Private company;;;STPL is an investment holding company of the PR Jindal group. The group has been in existence for over three decades and is engaged in diversified business of trading in manufacturing of SAW pipes, generating electricity from waste and manufacturing railway wagons etc. With the approval of merger from NCLT Cuttack of Glebe and Danta in STPL, the amalgamated entity has come into effect from April 01, 2018.
@@ -13738,6 +13792,7 @@ The company is part of the LongWing Energy Group (an іndependent рower рroduc
 48118;Anco Group Ltd.;Cambodia;Asset management firm;;;Anco Group Ltd. (also known as Anco Brothers Co. Ltd. and Anco Group) is a large Cambodian business conglomerate founded and chaired by Oknha Kok An, an influential businessman and Cambodian People's Party senator. The company operates a diverse portfolio of businesses, primarily focusing on casino operations, banking, utilities, and goods distribution
 48119;Orissa Manganese and Minerals Ltd (OMM);India;Private company;https://omml.org/index.html;;Orissa Manganese & Minerals Limited (OMML) is a Joint Venture between Atha Group and Misra Group. OMML is engaged in the business of exploration, development, mining, and processing of mineral assets. The Company has valuable merchant resources of manganese ore mines at Barbill in the state of Odisha with an approved capacity of 3.50 million TPA. The Company's strategy centres around optimum exploitation of the wealth inherent in its mines, that ensure value addition, utilization of waste/ rejects for value maximization and infrastructure creation for the long term and sustainable cost benefits. In addition to this OMML has entered into a Joint Venture (JV) with M/s. B. C. Dagara, the lessee of Suleipat iron mine. Sulaipat iron ore mine is located at Rairangpur in Mayurbhanj District of Orissa.
 48120;Joint Venture of Shri Birat Chandra Dagara and Orissa Manganese and Minerals Ltd;India;Private company;;;During 2010-11, Orissa Manganese and Minerals Ltd (OMM), a wholly owned subsidiary of steel maker Adhunik Metalik entered into 50:50 joint venture agreement with M/s Dagara Mines for the ownership, management and exclusive raising of iron ore in the Suleipat iron ore mines
+48121;Adhunik Metaliks Limited;India;Stock-exchange listed company;;;Adhunik Metaliks Limited was incorporated as Neepaz Metaliks Private Limited on 20th November 2001 under the Companies Act, 1956. The company subsequently became a public limited company and received a fresh certificate of incorporation in the name of Neepaz Metaliks Limited with effect from March 25, 2004. The name of the company has been further changed to Adhunik Metaliks Limited with effect from 9th August 2005.
 48123;Atha Group;India;Private company;https://www.athagroup.in/;;"Since six decades, Atha Group has been a pioneer in the mining industry and has grown into one of the most consistent and prominent players. Over the last decade, the group has focused on business diversification and expansion which has significantly boosted its performance.
 
 With its vast experience over the years and thorough knowledge of every operative nuance of various industries, Atha Group has not only managed to carve a niche for itself, but has also emerged as a brand name that is synonymous with quality in the Asian commodity market and in international markets.
@@ -13746,6 +13801,13 @@ Atha Group is managed by an inspiring leadership that is young, focused and is d
 
 The group endeavours to be a cost and quality front runner by achieving total integration in its operations across the mining and energy value chain. It manoeuvres an infrastructure intensive network and exercises integrated quality management process aimed at satisfactorily meeting customer requirements. Apart from attaining superior technological and quality-specific edge over its competitors, the group also pays close attention to the enhancement of safety, health and environmental protection."
 48124;Misra Group;India;Private company;https://misragroup.in/;;
+48125;Gupta Family Group Alliance (GFG Alliance);United Kingdom of Great Britain and Northern Ireland;Private company;https://www.gfgalliance.com/;;"GFG Alliance is a collection of global businesses and investments, owned by Sanjeev Gupta and his family.
+
+GFG has four core industry brands: LIBERTY, InfraBuild, ALVANCE and SIMEC. Independent of each other yet united through shared values and purpose to create a sustainable future for industry and society.
+
+Besides its core industrial businesses, GFG holds investments in financial services and property within a Family Office. Sanjeev Gupta and his wife Nicola are also the founders of the GFG Foundation – a registered charity that aims to develop industrial skills among young people.’
+
+As of January 2025, the companies in the group are Liberty Steel Group, Alvance Aluminium Group, and SIMEC, which develops and produces renewable energy."
 48126;Kurmitar Iron Ore Mining Private Limited (KIOMPL);India;Private company;;;Kurmitar Iron Ore Mining Private Limited (KIOMPL) is an active Indian mining company operating the OMC Kurmitar Mine located in the mineral-rich Sundargarh district of Odisha. Incorporated in October 2019, KIOMPL operates as a subsidiary within the Adani Group framework and supplies iron ore exclusively to the state-owned Odisha Mining Corporation (OMC) under a 25-year agreement
 48127;Adani Enterprises Limited (AEL);India;Asset management firm;https://www.adanienterprises.com/;;Adani Enterprises Limited is a publicly traded multinational conglomerate and India's largest listed business incubator. As the flagship company of the Adani Group, it focuses on large-scale infrastructure projects, energy and utilities, transport and logistics, and natural resource
 48128;UA RENERGY LLC;Ukraine;Private company;;;"National identification code - 45475068.
@@ -13755,19 +13817,25 @@ The ultimate beneficiary is Vitaliy Borisovich Antonov, who has Swiss citizenshi
 NHPC was incorporated on November 7, 1975 as a Private Limited Company under the name “National Hydroelectric Power Corporation private Ltd”. NHPC was converted to Public limited company w.e.f. April, 2, 1986. The name of the company was changed to its present name “NHPC Limited” in 2008. NHPC was conferred Miniratna Status by Govt. of India in April, 2008 and became a listed company on NSE and BSE after successfully concluding its IPO in 2009. The company was conferred Navratna status in August, 2024.
  
 NHPC has an authorized share capital of ₹ 17,500 crore, paid up share capital of ₹10,045.03 crores and an investment base (Assets) of ₹ 98463.90 Crore (standalone) as on 31.03.2026. It is an ISO: 9001:2015, ISO-14001:2015 and ISO 45001:2018 certified company. Its vision is “To be a global leading organization for sustainable development of clean power through competent, responsible and innovative values”."
+48134;Rainforest Defense Company LLC;United States of America;Private company;https://rainforestdefense.co/;;Rainforest Defense Company LLC (RDC), a Delaware-registered company based in New York, USA. RDC may implement activities through wholly owned local subsidiaries, but no external investors, financiers, or downstream partners are identified at this stage.
+48135;Triunfo Do Xingu Restauração Ecológica Sociedade De Propósito Específico Ltda;Brazil;Private company;;;
 48138;Alba Viento Power Corporation;Philippines;Private company;https://www.alba-renewables.com/project/botolan-wind/;;Alba Viento Power Corporation is a special-purpose vehicle wholly owned by Alba Renewables Philippines Corp.. They are currently spearheading a massive 300-megawatt (MW) wind farm in Zambales, Philippines, representing a $600 million (₱34 billion) investment aimed at boosting the Luzon grid.
 48139;Alba Renewables Philippines Corp.;Philippines;Private company;;;Alba Renewables Philippines is the Philippine branch of Alba Renewables which is based in Singapore.
 48140;Alba Renewables;Singapore;Private company;https://www.alba-renewables.com/;;Alba Renewables is a Brookfield company developing, building, and operating utility-scale renewable energy infrastructure across Southeast Asia.
 48141;CHPB Development Company;Cambodia;Private company;;;
 48142;Sikkim Urja Limited;India;Private company;;;
 48144;Thach Khe Iron Ore Joint Stock Company (TIC);Vietnam;Semi state-owned company;;;Thach Khe Iron Ore Joint Stock Company (TIC) was established in 2006 as a joint venture between multiple domestic investors, with a view to developing the TKIOM deposit in order to provide iron ore to meet domestic demand and for sales to the export market. The TIC has nine main domestic shareholders, most of which are state-owned enterprises.
+48145;Colorado Empreendimentos Sustentáveis Ltda;Brazil;Private company;;;Not a lot of informatiion available regarding the Colorado Empreendimentos Sustentáveis Ltda. Based on a Project Document on which the company is the proponent, Colorados is a family-owned company that acquired its land in the region where the project situated in 2011 through the purchase of lots from settlers and companies in the area.
 48147;Qingdao Tian Rui Group;China;State-/government (owned) company;;;
 48148;Memot Rubber Plantation Co. Ltd.;Cambodia;Private company;http://www.memot-mrp.com/;;Memot Rubber Plantation Co., Ltd is a leading company in Cambodia’s agro-industrial sector, specializing in rubber cultivation, natural rubber production, and processing. Through its large-scale plantations and technical expertise, the company actively contributes to the development of the rubber industry and to Cambodia’s economic growth.
+48149;Amak Investment S.A.;Argentina;Private company;;;
 48150;Vietnam Steel Corporation (Vnsteel);Vietnam;State-/government (owned) company;https://vnsteel.vn/;;Vietnam Steel Corporation (VNSTEEL) was established on the basis of merging the production and trading firms in Vietnam's steel industry, namely Metal Corporation and Steel Corporation. The birth of Vietnam Steel Corporation is associated with the development history of the country and the metallurgical industry, laying a solid foundation for the development of the domestic steel industry. Currently, VNSTEEL operates under the model of a Joint Stock Company with nearly 40 subsidiaries, join ventures and affiliates.
 48151;Ha Tinh Minerals and Trading Joint - Stock Corporation (MITRACO);Vietnam;Semi state-owned company;https://mitraco.com.vn/;;"Ha Tinh Minerals and Trading Corporation (MITRACO) was established under Decision No. 61/2003/QD-TTg dated April 18, 2003, by the Prime Minister, operating under the Parent - Subsidiary model. The predecessor of MITRACO was the Ha Tinh Titanium Extraction, Processing, and Export Company, established under Decision No. 1150 QD/UB-CN dated August 6, 1996, by the People's Committee of Ha Tinh Province.
 
 Following Document No. 44/TTg-DMDN dated January 10, 2012, of the Prime Minister, Mitraco took steps to convert from a 100% state-owned enterprise to a joint-stock company."
 48152;Joint Stock Commercial Bank for Investment and Development of Vietnam;Vietnam;Commercial Bank;https://bidv.com.vn/en/ve-bidv;;BIDV is a Vietnamese state-owned bank in Vietnam. It is the country's biggest bank by assets ($72 billion USD) as of June 2021. According to the United Nations Development Programme report on the 100 largest enterprises in Vietnam, BIDV is in the 4th position after Agribank, VNPT, and EVN.
+48153;People's Committee of Ha Tinh Province;Vietnam;Government institution;;;
+48154;Ademar Luiz Bedin and Nilce Ferrari Bedin;Brazil;Individual entrepreneur;;;
 48156;SPHP Co. Pte. Ltd.;Singapore;Asset management firm;;;SPHP Co. Pte. Ltd. is a Singapore-registered investment holding firm established in February 2018. The company operates a massive 80-megawatt hydroelectric power plant in the Pursat province of Cambodia via its wholly-owned subsidiary, SPHP (Cambodia) Co. Ltd.
 48158;Office Chérifien des Phosphates Société Anonyme (OCP SA);Morocco;Semi state-owned company;;;
 48160;PT Yiwan Mining;Indonesia;Private company;;;PT. Yiwan Mining, a limited liability company incorporated in the Republic of Indonesia, operates a 4,001-hectares mine in the Village of Mekarsari, the District of Simpang Empat (formerly Batulicin), Regency of Tanah Bumbu, in the Province of South Kalimantan, the Republic of Indonesia. As of October 09, 2011, it was substantially owned by a certain Mr. Bin (~99.83%), with the remaining shares held by a certain Mr. Suhandi.
@@ -13789,6 +13857,12 @@ DPM’s Anjing Hitam and Lae Jahe Projects have 11 million tones of ore reserves
 
 In April 2024, Carren Holdings Corporation Limited committed to provide a loan of $245 million for the development of the Dairi Prima Mineral-led zinc mine."
 48171;China Nonferrous Metal Industry’s Foreign Engineering and Construction Co., Ltd. (NFC);China;Stock-exchange listed company;https://nfc.cnmc.com.cn/;;China Nonferrous Metal Industry's Foreign Engineering and Construction Co., Ltd (hereinafter referred to as NFC) was established in 1983 with the approval of the State Council. On April 16, 1997, the reorganization was completed, high-quality assets were extracted and restructured to form NFC, which was listed on the Shenzhen Stock Exchange (stock code: 000758), and held by China Nonferrous Metal Mining (Group) Co., Ltd., a large central government-owned enterprise in China.
+48172;CNIC Corporation Limited (CNIC);China, Hong Kong Special Administrative Region;Investment fund;https://eng.cnic.com;;CNIC Corporation Limited (CNIC) was first incorporated in Hong Kong in May 2012, with an initial capital of USD 11.111 billion. CNIC is committed to operating globally through a market based, commercial and professional approach. With the help of capital, CNIC aims to support interconnectivity between different countries worldwide, generating the momentum and opportunities needed to drive global economic development.
+48173;China Reform Holdings Corporation (CRHC);China;State-/government (owned) company;http://www.crhc.cn/;;"The China Reform Holdings Corporation is a Chinese state-owned investment holding company. The company's purpose is to make investments in industries related to the national security and economy of China.
+
+In June 2022, Private Equity International ranked China Reform Fund Management, the private equity arm of CRHC as the largest private equity firm in Asia-Pacific based on total fundraising over the most recent five-year period.
+
+As of August 2022, CRHC had invested in 163 state-owned enterprises (SOEs) listed on Chinese stock exchanges with 75% of them being in strategic emerging industries."
 48176;T.S.M.W. Co., Ltd.;Cambodia;Private company;;;T.S.M.W. Co., Ltd. is a Cambodian company known primarily for its involvement in controversial Economic Land Concessions (ELCs) and large-scale industrial logging operations in the country
 48179;La Banque Centrale Populaire (BCP);Morocco;Stock-exchange listed company;https://www.groupebcp.com;;Listed on the Casablanca Stock Exchange under the ticker BCP.
 48180;Yuzhne Energy LLC;China, Hong Kong Special Administrative Region;Private company;https://yuzhne-energy.com.ua/;;Identification code of company is 41457925.
@@ -13822,6 +13896,10 @@ Tax ID – 11551757."
 48208;ZAKHIDNA WPP 3 LLC;Ukraine;Private company;;;National code - 43884717.
 48209;Lentorex Enterprises LTD;Cyprus;Private company;;;
 48210;Greenville closed non diviversified venture corporate Investment Fund;Ukraine;Investment fund;;;
+48211;GMF Latinoamericana S.A.;Argentina;Private company;https://www.gmfsa.com.ar/inicio;;
+48212;360 Conservación Patagonia;Argentina;Private company;https://www.360energy.solar/conservacion-patagonia;;
+48213;360 Energy;Argentina;Private company;https://www.360energy.solar/;;
+48214;Unitán S.A.I.C.A.;Argentina;Private company;https://www.unitan.net/es-index.html;;UNITAN is an industry leader in terms of volume, product line, and quality. Its production capacity enables it to export to more than fifty countries. At its two factories located in the provinces of Chaco and Formosa, a team of six hundred people works daily to maintain this leadership position. The company has achieved ISO 9001-2015, BPM-HACCP, and PEFC certifications, with GMP+ certification forthcoming, all of which underscore our management’s commitment and ensure quality and full support for our customers.
 48215;Shri Rajesh P. Timblo;India;Individual entrepreneur;;;Controls Godbaem Ou Cuttiem (Curpem) Mine (TC No. 63/51)
 48219;Franko Solar LLC;Ukraine;Private company;;;National code - 37058077.
 48222;Philex Gold Philippines Inc. (PGPI);Philippines;Private company;;;The Sibutad Project is managed by Philex Gold Philippines, Inc. (PGPI), a wholly-owned subsidiary of Philex Mining Corporation, located in Zamboanga del Norte under Mineral Production Sharing Agreement MPSA-063-97-IX.
@@ -13831,9 +13909,20 @@ The ultimate beneficiaries of the company are Tivnikli Ebubekir and Tivnikli Fat
 48225;Zaporizkyi iron-ore plant PJSC;Ukraine;Private company;;;National code 00191218
 48227;Ovidiopol Energy LLC;Ukraine;Private company;;;National code - 37066931. One of the company's ultimate beneficiaries is the German citizen Röger Dietmar Heiner
 48228;NMDC-CMDC Limited (NCL);India;Private company;;;"Leaseholder of Bailadila Depost-13; joint venture between the National Mineral Development Corporation (NMDC) and the Chhattisgarh Mineral Development Corporation Ltd (CMDC)."
+48229;NMDC Limited;India;Semi state-owned company;https://www.nmdc.co.in/;;"Incorporated in 1958 as a Government of India public enterprise, NMDC is the single largest producer of iron ore in India. It owns and operates highly mechanized iron ore mines in Chhattisgarh and Karnataka and has its registered office at Hyderabad, Telangana. NMDC is considered to be one of the low-cost producers of iron ore in the world. It also operates the only mechanized diamond mine in India at Panna, Madhya Pradesh.
+
+The Company is producing about over 50+ MTPA of iron ore from its major iron producing units i.e. from Bailadila Sector in Chhattisgarh and Donimalai in Bellary-Hospet region in Karnataka. NMDC envisages to have an iron ore production capacity of 100 MNT by FY30.
+
+The equity shares of NMDC are listed on the Bombay Stock Exchange and the National Stock Exchange of India.
+
+As of February 2020, the Government of India held a 69.65% equity in NMDC."
+48230;Chhattisgarh Mineral Development Corporation Ltd (CMDC);India;State-/government (owned) company;http://www.cmdc.co.in/;;CMDC limited was incorporated on June 7, 2001, under the Companies Act by the Registrar of Companies. The State's Chhattisgarh Mineral Development Corporation (CMDC), singly or in joint venture, undertakes scientific exploration , commercial exploitation and viable trading of minerals in the State.
 48231;Element ASA;Norway;Stock-exchange listed company;http://www.intexresources.com/;;"Element ASA is an international mineral exploration and development company based in Oslo, Norway. Its main focus has been the massive, controversial Mindoro Nickel Project on Mindoro Island in the Philippines, which faced strong local environmental opposition and provincial mining bans.
 
 was originally named Intex Resources ASA,"
+48233;China North Industries Corporation (NORINCO);China;State-/government (owned) company;http://en.norinco.cn/;;"China North Industries Corporation (NORINCO) is the major role in the international operations of the nation’s arms industry, the pioneer in high-quality joint development of the ""Belt and Road"" initiative, and an important team for implementing the Chinese national ""going global"" strategy.
+
+NORINCO actively carries out exploration, development, production and trade of overseas petroleum and mineral resources. It has constructed and operated flagship projects in countries along the Belt and Road such as the East Baghdad Oil Field in Iraq, and the Copper-Cobalt Ore Project in the Democratic Republic of the Congo, thus forming an industrialized management and development mode of petroleum and mineral resources with distinct NORINCO’s characteristics."
 48239;DMCI Mining Corporation (DMC);Philippines;Private company;;;DMCI Mining currently operates two mines in Santa Cruz, Zambales, through Zambales Diversified Metals Corporation (ZDMC) and Zambales Chromite Mining Company (ZCMC). The company is also actively developing new mining sites in Palawan to expand its operations through Berong Nickel Corporation (BNC).
 48240;KSK Consulting JSC;Czech Republic;Private company;;;The corporate identification number (IČO) is 25543041
 48241;Minerfin JSC;Slovakia;Private company;https://www.minerfin.sk/en/;;Company Id. (IČO): 31 401 333
@@ -13847,6 +13936,9 @@ was originally named Intex Resources ASA,"
 48249;MDG closed non-diversified venture corporate invest fund JSC;Ukraine;Investment fund;;;National code - 45439166.
 48251;Pacific Metals Co., Ltd.;Japan;Stock-exchange listed company;https://www.pacific-metals.co.jp/en/;;Pacific Metals Co Ltd. is a Japanese company. It is listed on the Nikkei 225. The company manufactures and sells ferronickel products. Through its four subsidiaries and seven associate companies, Pacific Metals engages in the complete production cycle from refining ore, to product creation, to sales, to energy production and waste recycling. In 2015, a comparison of Pacific Metals with three other Asian metal producers yielded evidence of a stable production model with sales for the quarter ended in March 2015 reported at ¥61.23 billion (US$508.17 million) as compared to 2010 sales of ¥58.49 billion. The data represents overall sales, as the electrical segment showed a decrease in sales over the same period of ¥1.36 billion.
 48252;Mt. Labo Exploration and Development Corporation (MLEDC);Philippines;Private company;;;Mt. Labo Exploration and Development Corporation ('MLEDC') currently holds a consolidated mineral production sharing agreement, MPSA No. MLC-MRD-459-Amended I, covering two mining projects in Labo, Camarines Norte, Bicol Philippines.
+48253;SageCapital Partners, Inc.;Philippines;Private company;;;SageCapital is a holding company incorporated under the laws of the Philippines and, in turn, owns 60% of the outstanding capital stock of Mt. Labo Exploration and Development Corporation (“MLEDC”), a Philippine mining and minerals exploration development company that operates the Mabilo Project (“Mabilo”), located in the Camarines Norte Province, Eastern Luzon, Philippines.
+48254;SRM Gold;British Virgin Islands;Private company;;;Holds 40% interest in Mt. Labo Exploration and Development Corporation (“MLEDC”), a Philippine mining and minerals exploration development company that operates the Mabilo Project (“Mabilo”), located in the Camarines Norte Province, Eastern Luzon, Philippines.
+48255;RTG Mining Inc.;Australia;Stock-exchange listed company;https://www.rtgmining.com/;;RTG Mining Inc. (RTG) is a mining and exploration company focused on developing and operating mines in emerging markets, listed on both the Australian and Toronto Stock Exchanges. The most recent development by the RTG management team was the largest operating gold mine in the Philippines, the Masbate Mine. The RTG team has successfully developed and operated 7 new mines throughout the world. Given the extensive experience in emerging markets, an important focus of the team is respecting both environmental and social issues, implementing world's best practices. This focus has resulted in these mines winning awards around the world for RTG's achievements.
 48256;Svyatogor JSC;Russian Federation;Stock-exchange listed company;http://www.svg.ru/;;National code 6618000220
 48257;Ural Mining and Metallurgical Company JSC;Russian Federation;;http://www.ugmk.com/;;
 48258;Sorentomines, Inc.;Philippines;Private company;;;"Sorentomines, Inc. is a mining company duly organized under Philippine law on 4 March 2008. It is principally owned by Mr. Dave A. Lerio, Mr. William Francis G. Hernandez, and Wildpeak Trading Limited, a limited company based in the British Virgin Islands.
@@ -13868,6 +13960,11 @@ No final delisting order has been publicly released, while trading in the compan
 48264;Abrakadabra Goldfields Corporation;Philippines;Private company;;;Abrakadabra Goldfields Corporation was established as a joint venture between Olympus Pacific Minerals Inc. (OYM), through its wholly-owned subsidiary Kadabra Mining Corporation (KMC), Jabel Corporation, Abra Mining and Industrial Corporation (AMIC), and PhilEarth Mining Corporation in respect of the Capcapo Gold Property in Abra Province.
 48265;Kadabra Mining Corporation;Philippines;Private company;;;KADABRA MINING CORPORATION (“KMC”) is a corporation organized and existing under thelaws of the Philippines and a wholly-owned subsidiary of OYM, having its principal office  at 26 Finlandia Townhomes, P. Binay Street, San Isidro Village, Makati City, Metro Manila, Philippines, represented by its Chairman and President, Mr. Charles A. F. Barclay.
 48266;PhilEarth Mining Corporation (PMC);Philippines;Private company;;;PHILEARTH MINING CORPORATION (“PMC”) is a corporation in the process of being organized under the laws of the Philippines represented by its promoter and incorporator, Mr. Alfredo S. Cruz residing at Unit 27, Finlandia Townhomes, P. Binay St., San Isidro Village, Makati City, Philippines.
+48267;Olympus Pacific Minerals Inc. (OYM);Canada;Stock-exchange listed company;;;Olympus Pacific Minerals Inc. is a Canadian company with international operations involved in the exploration, development and mining of mineral properties in Southeast Asia. It is listed on the Toronto Stock Exchange under the symbol OYM, on the Australian Securities Exchange under the symbol OYM and trades on the OTCQX in the United States under the symbol OLYMF.
+48268;Prime Resources Holdings Inc.;Philippines;Private company;;;Prime Resources Holdings is a company organized primarily to hold Mr. Manuel Paolo A. Villar's interests in the mining industry.
+48269;Prime Asset Ventures, Inc. (PAVI);Philippines;Private company;https://pavi.com.ph/;;Prime Asset Ventures, Inc. (PAVI) is a Filipino-owned premier investment and holdings company driven to improve the lives of Filipinos through the building and managing of public utilities and infrastructure in support of nation-building. Since its incorporation in 2011, PAVI has been successful in building and operating a diverse portfolio of infrastructure and public utility assets.
+48270;Parque Eólico Valle de los Vientos S.A.;Chile;Private company;https://www.enel.cl/es/conoce-enel/nuestras-centrales/parque-eolico-valle-de-los-vientos.html;;
+48272;Patagonia Wind Energy S.A.;Argentina;Private company;;;Patagonia Wind Energy S.A. is an Argentine corporate entity headquartered in Olivos, Vicente López, Buenos Aires Province, focused on electric power generation, transmission, and distribution, specifically leveraging the high-capacity onshore wind resources of the Patagonia region.
 48273;Fersa Panamá S.A.;Panama;Private company;;;Fersa Panamá S.A. was originally a Panamanian renewable energy developer affiliated with the Spanish company Fersa Energías Renovables, focused on developing wind farm projects like Toabré and Antón. The company later changed its name to Parque Eólico Toabré S.A. after ownership and stakeholder adjustments.
 48275;South Africa Mainstream Renewable Power Khobab;South Africa;Private company;https://www.mainstreamrp.com/markets-projects/africa/south-africa/khobab-wind-farm/;;South Africa Mainstream Renewable Power Khobab Wind (RF) Pty Ltd is the special-purpose corporate entity behind the 140-megawatt Khobab Wind Farm in South Africa's Northern Cape. Developed by Mainstream Renewable Power, the project features 61 wind turbines and operates alongside its sister project, the Loeriesfontein 2 Wind Farm
 48276;Clean Energy LLC;Mongolia;Private company;https://cleanenergy.mn/;;Set up as a joint venture by Newcom and other shareholders as the special purpose vehicle for the implementation of the Salkhit Wind Farm, the first grid-connected wind farm in Mongolia.
@@ -13904,7 +14001,7 @@ The company invested in the Song Bung 5 Hydropower plant in the form of Build-Ow
 48322;Chekhovsky Andrіу Anatolіyovych;Ukraine;;;;
 48323;Operadores Concentrados Peruanos SAC;Peru;Private company;https://www.ocpperu.com/mina-cobriza/;;
 48325;Rio2 Limited;Canada;Stock-exchange listed company;https://www.rio2.com/investors;;
-48329;Grupo México / Southern Copper Corporation;Mexico;;;;
+48329;Grupo México;Mexico;Stock-exchange listed company;https://www.gmexico.com/;;
 48331;Strike Resources Limited;Australia;Stock-exchange listed company;http://strikeresources.com.au/?lang=es;;
 48332;Zhytomyrska WPP LLC;Ukraine;Private company;;;
 48334;SVR TRADЕ LLC;Ukraine;Private company;;;National code - 44411030.
@@ -13918,18 +14015,23 @@ The company invested in the Song Bung 5 Hydropower plant in the form of Build-Ow
 48344;Norcobre SA;Peru;Private company;https://www.norcobre.com.pe/;;Norcobre SA is a Peruvian mining company that operates the Contonga polymetallic mine in Áncash, Peru. The asset was previously owned by global commodities giant Glencore (via its subsidiary Empresa Minera Los Quenuales) between 2017 and 2022. In May 2022, Glencore divested the operation to Norcobre SA, making it a wholly owned subsidiary of Compañía Minera Lincuna S.A., a privately held Peruvian mining enterprise. As a private entity, Lincuna controls the entire investment chain without listing shares on public stock exchanges.
 48345;Volyn West Wind-1 LLC;Ukraine;Private company;;;National code - 43093800.
 48348;Bifox Limited;Australia;Other;https://bifox.com.au/;;Classification: Unlisted public company.
+48349;Ekeko S.A.;Argentina;Private company;;;
 48350;ArcelorMittal Las Truchas Complex Mine;Mexico;;;;
+48351;Mamaland Company S.A.;Portugal;Private company;https://www.mota-engil.com/en/initiatives/mamaland-mota-engil-group-company-dedicated-to-the-implementation-and-maintenance-of-sustainable-systems/;;Mamaland – a Mota-Engil company that started its activity in 2023 – is dedicated to the development, implementation and maintenance of sustainable systems.
 48352;Sociedad Minera El Brocal SA;Peru;Private company;https://www.elbrocal.pe/;;Parent: Compañía de Minas Buenaventura S.A.A., which holds 61.43% of El Brocal through direct and indirect interests. Buenaventura is NYSE-listed (Commission file 001-14370).
 48353;Compañia Minera Miski Mayo SRL;Peru;Private company;https://www.miskimayo.com/s/?language=es_PE;;"Compañía Minera Miski Mayo S.R.L. The 10-K states the interest is held through ""a wholly-owned indirect subsidiary of Mosaic"", and names MVM Resources International, B.V. as the general partner of the company. The Mosaic Company (United States) — 75% economic interest. Mitsui & Co., Ltd. (Japan) — 25%."
 48354;Empresa Minera Los Quenuales SA;Peru;Private company;https://alpayana.com/nosotros/;;"Registered title-holder: Empresa Minera Los Quenuales S.A.
 Current parent: Alpayana S.A.C., which acquired 100% of the shares of Los Quenuales from Glencore.
 Former parent: Glencore plc — Los Quenuales was a subsidiary of Glencore Finance (Bermuda)."
+48355;North Bay Resources Inc.;United States of America;Stock-exchange listed company;https://northbay-resources.com/;;
 48360;Solaris Resources AG;Switzerland;;;;
+48362;Green World Resources Limited (GWRL);Cayman Islands;Private company;;;Green World Resources Limited (GWRL) is a foreign direct investment subsidiary of Eco Solution established in the Cayman Islands.
 48363;Dutch Green Project Management B.V.;Netherlands;Private company;;;
 48364;Green Earth Group N.V.;Netherlands;Stock-exchange listed company;https://www.green.earth/about-us;https://opencorporates.com/companies/nl/29045866;
 48365;Monarca Minerals Inc.;Canada;;https://monarcaminerals.com/;;
 48366;Altos Hornos De MX SAB de CV;Mexico;;;;
 48367;Peña Colorada;Mexico;;;;
+48369;Minera San Cristóbal SA;Bolivia;Private company;https://www.minerasancristobal.com/v3/es/;;
 48370;Compagnie de Tifnout Tighanimine (CTT);Morocco;Private company;;;
 48372;Peatland Ecosystems FZ LLC;United Arab Emirates;;;;
 48373;Kozyatynska WPP LLC;Ukraine;Private company;;;National code - 45431036.
@@ -13945,3 +14047,51 @@ Former parent: Glencore plc — Los Quenuales was a subsidiary of Glencore Finan
 48381;AMP Holdings CJSC;Armenia;Private company;;;National code 00475028
 48383;Myanmar C.P. Livestock Company Limited;Myanmar;Private company;;;Myanmar C.P. Livestock Co., Ltd. is a leading fully integrated agro-industrial and food business in Myanmar and a subsidiary of Thailand's Charoen Pokphand Group (CP Group).
 48384;Global Serviços de Engenharia;Brazil;Private company;;;
+48385;Cong Ly Construction - Trading - Tourism Co., Ltd.;Vietnam;Private company;https://conglycm.com.vn/;;
+48386;Teghout CJSC;Armenia;Private company;https://teghoutmining.am/en/;;
+48387;Cuprar RA LLC;Armenia;Private company;;;
+48389;Dynamic Frontier Holdings LLC;United States of America;Private company;;;
+48390;Silver Elephant Mining Corp.;Canada;Stock-exchange listed company;https://silverelef.com/;;
+48391;Fortune Resources LLC;Armenia;Private company;;;Registration number 39.110.01312
+48392;Caspian Bounty Steel Ltd;British Virgin Islands;Private company;;;
+48393;Suren Ayvazyan;Armenia;Individual entrepreneur;;;Suren Ayvazyan is the son of former Armenian Minister of Nature Protection Vardan Ayvazyan. He directly held a 28% stake in Nagin Ltd, one of the companies controlling the Hrazdan iron ore project before the entry of Chinese investor Fortune Oil. Public sources also associate the project with Tigran Arzakantsyan, while ownership structures included offshore entities registered in the British Virgin Islands.
+48394;Tha Khin Sit Mining, Import and Export Company;Myanmar;Private company;;;Tha Khin Sit Mining (officially known as Tha Khin Sit Mining, Import and Export Company) is a Chinese joint-venture company operating in Kachin State, Myanmar, specifically around Waingmaw township
+48395;Bounty Resources Armenia Limited (BRAL) LLC;Armenia;Private company;;;
+48396;Fortune Oil plc;China;Stock-exchange listed company;;;
+48402;Mriia ALLC;Ukraine;Private company;;;"National ID 30378024
+Previously part of Kernel holding"
+48403;TSH Logistics Sdn Bhd;Malaysia;Private company;;;
+48404;H&P Zvornik LLC;Bosnia and Herzegovina;Private company;;;"VAT 4405075070009,
+Reg.no. 59-01-0064-23,
+Established 6/7/2023
+Part of the Pavgord Group"
+48406;Delloyd Plantation Sdn Bhd;Malaysia;Private company;;;Delloyd Plantation Sdn Bhd undertakes Delloyd Group's oil palm plantation operations.
+48407;Jabelmalux SA;Luxembourg;Private company;;;
+48415;Minera México S.A. de C.V.;Mexico;Private company;https://southerncoppercorp.com/eng/corporate-structure/;;
+48420;Anglo American Quellaveco S.A.;Peru;Private company;https://peru.angloamerican.com/;;
+48421;ArcelorMittal México SA de CV;Mexico;Stock-exchange listed company;https://mexico.arcelormittal.com/;;
+48440;Vinh Hung Group;Vietnam;Private company;https://www.vhgroup.com.vn/;;
+48441;Joint Venture between Hong Kong and Japan (Itochu Corp.);China, Hong Kong Special Administrative Region;Private company;;;Formed SFR Vietnam, a company engaging in woodchip production and export, with the VH Group.
+48449;Uranium One Mining Corp.;Canada;Stock-exchange listed company;https://uraniumone.com/;;
+48450;PT Citranusa Intisawit (PT CNIS);Indonesia;Private company;;;PT CNIS operates an oil palm plantation and a mill in West Kalimantan.
+48463;Corex Global S. de R.L. de C.V.;Mexico;Private company;;;
+48468;Euromax Resources LTD;North Macedonia;Private company;;;
+48469;Euromax Resources Ltd;Canada;Private company;https://www.euromaxresources.com/;;
+48471;Kashime Copper Limited;Zambia;Private company;;;
+48476;Mykolaivka SPP;Ukraine;Other;;;This profile was created to show that a project has three operating companies: KLARION SOLAR LLC, KAPELLA SOLAR LLC and ORION SOLAR LLC.
+48477;KAPELLA SOLAR LLC;Ukraine;Private company;;;National code - 37774086.
+48478;Krasolena Investment LTD;Cyprus;Private company;;;
+48479;KLARION SOLAR LLC;Ukraine;Private company;;;National code - 37773873.
+48480;Koltreso Commercial LTD;Cyprus;Private company;;;
+48481;ORION SOLAR LLC;Ukraine;Private company;;;National code - 37773915.
+48482;Ohotnykove SPP;Ukraine;Other;;;"This profile was created to show that a project has four operating companies: OMAO SOLAR LLC, OSPREY SOLAR LLC, ORIOLE SOLAR LLC, OUZEL SOLAR LLC
+All of these companies are connected to the Austrian company Activ Solar."
+48484;OMAO SOLAR LLC;Ukraine;Private company;;;National code - 36905429.
+48485;Hyperion Netherlands B.V.;Netherlands;Private company;;;
+48486;Larnaca B.V.;Netherlands;Private company;;;
+48487;OSPREY SOLAR LLC;Ukraine;Private company;;;National code - 36905446.
+48488;ORIOLE SOLAR LLC;Ukraine;Private company;;;National code - 36905434.
+48489;OUZEL SOLAR LLC;Ukraine;Private company;;;National code - 36905413.
+48496;Cameroon Mining Company (CMC);Cameroon;;https://www.cameroonminingcompany.com/operations;;The 90% is held by a consortium of chinese state owned companies
+48498;Neptun Solar LLC;Ukraine;Private company;;;"National code - 37326260.
+The company was owned by the Austrian company Activ Solar until 2016."
