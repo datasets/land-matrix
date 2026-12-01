@@ -78,6 +78,8 @@ Deal Number;Target Country;Target Region;Investor 1;Investor 2;Investor 3;Invest
 486;Philippines;South-East Asia;ECO Global Bio-Oils Inc. (EGBO);Eco Solutions Co Ltd;;Philippines;Republic of Korea;;South-East Asia;;;Private;Private;;Jatropha;;;;100000.0
 544;Vietnam;South-East Asia;InnovGreen;Sinar Mas Group;;Vietnam;Indonesia;;South-East Asia;South-East Asia;;Private;Private;;Eucalyptus;;;;63000.0
 545;Vietnam;South-East Asia;Sojitz Vietnam Company Ltd.;Sojitz Group;;Vietnam;Japan;;South-East Asia;Eastern Asia;;Private;Private;;Eucalyptus;;;;46500.0
+556;India;Southern Asia;Mission Biofuels India Pvt Limited;Mission NewEnergy Limited;;India;Australia;;Southern Asia;Oceania;;Private;Private;;Jatropha;;;;78509.01
+575;India;Southern Asia;JSW Bengal Steel Ltd.;Agriculture Projects Management Agency;;India;Georgia;;Southern Asia;Western Asia;;Private;Government;;;;;;1740.0
 614;India;Southern Asia;Clenergen India Private Limited;Clenergen Corporation;;India;United States of America;;Southern Asia;;;Private;Private;;Bamboo;;;;3642.0
 644;India;Southern Asia;Nandan Bio Energy Pte Ltd. (subsumed);Nandan Cleantec PLC;;India;United Kingdom of Great Britain and Northern Ireland;;Southern Asia;;;Private;Private;;Jatropha;;;;40800.0
 645;India;Southern Asia;Bharat Renewable Energy Limited;Nandan Cleantec PLC;;India;United Kingdom of Great Britain and Northern Ireland;;Southern Asia;;;Private;Private;;Jatropha;;;;3637.0
@@ -100,7 +102,7 @@ Deal Number;Target Country;Target Region;Investor 1;Investor 2;Investor 3;Invest
 749;Brazil;South America;"BrasilAgro—Companhia Brasileira de Propiedades Agrícolas (""BrasilAgro"")";Cresud S.A.;;Brazil;Argentina;;South America;South America;;Private;Private;;;;;;24212.0
 754;Brazil;South America;Louis Dreyfus Company Brasil S.A.;Louis Dreyfus Group;;Brazil;Netherlands;;South America;Western Europe;;Private;Private;;;;;;30000.0
 766;Brazil;South America;Azenglever Agropecuaria Ltda.;Stora Enso;;Brazil;Finland;;South America;Northern Europe;;Private;Private;;Eucalyptus;;;;45700.0
-767;Brazil;South America;Veracel Celulose S.A.;Stora Enso;;Brazil;Finland;;South America;Northern Europe;;Private;Private;;Eucalyptus;;;;221086.0
+767;Brazil;South America;Veracel Celulose S.A.;Stora Enso;;Brazil;Finland;;South America;Northern Europe;;Private;Private;;Eucalyptus;;;;237513.0
 768;Brazil;South America;Raizen;Royal Dutch Shell;;Brazil;Netherlands;;South America;Western Europe;;Private;Private;;;;;;1300000.0
 774;Brazil;South America;Renuka do Brasil SA;Shree Renuka Sugars;;Brazil;India;;South America;Southern Asia;;Private;Private;;;;;;78000.0
 775;Brazil;South America;Macquarie Crop Partners;Maquarie Group Ltda;;Brazil;Australia;;South America;Oceania;;Private;Private;;;;;;27807.0
@@ -225,7 +227,7 @@ Deal Number;Target Country;Target Region;Investor 1;Investor 2;Investor 3;Invest
 1374;Kenya;Sub-Saharan Africa;Lake Agro Limited;Rai Group Limited;;Kenya;Kenya;;Sub-Saharan Africa;Sub-Saharan Africa;;Private;Private;;Rice;Banana;;;6899.2
 1391;Liberia;Sub-Saharan Africa;Firestone Liberia Inc;Bridgestone Corporation;;Liberia;Japan;;Sub-Saharan Africa;Eastern Asia;;Private;Private;;Rubber;;;;48153.0
 1393;Liberia;Sub-Saharan Africa;LIBINC Oil Palm Inc;Di-Yi;;Liberia;Malaysia;;Sub-Saharan Africa;South-East Asia;;Private;Private;;;;;;12911.25
-1395;Liberia;Sub-Saharan Africa;Liberia Forest Products Inc.;Batu Kawan Berhad;;Liberia;Malaysia;;Sub-Saharan Africa;South-East Asia;;Private;Private;;;;;;8011.0
+1395;Liberia;Sub-Saharan Africa;Liberia Forest Products Inc.;Di-Yi;;Liberia;Malaysia;;Sub-Saharan Africa;South-East Asia;;Private;Private;;;;;;8011.0
 1396;Liberia;Sub-Saharan Africa;Golden Veroleum (Liberia) inc.;Sinar Mas Group;Massingham International Ltd;Liberia;Indonesia;Singapore;Sub-Saharan Africa;South-East Asia;South-East Asia;Private;Private;Private;;;;;220000.0
 1412;Madagascar;Sub-Saharan Africa;SMCTR Société Malgache de Collecte et de Transformation de la Résine;DRT;;Madagascar;France;;Sub-Saharan Africa;Western Europe;;Private;Private;;Pine;;;;10000.0
 1414;Madagascar;Sub-Saharan Africa;Green Energy Madagascar;Hunter Resources PLC;;Madagascar;United Kingdom of Great Britain and Northern Ireland;;Sub-Saharan Africa;;;Private;Private;;Jatropha;;;;495000.0
@@ -468,7 +470,6 @@ Deal Number;Target Country;Target Region;Investor 1;Investor 2;Investor 3;Invest
 3582;Indonesia;South-East Asia;PT Sawit Graha Manunggal;Anglo-Eastern Plantations Plc;;Indonesia;United Kingdom of Great Britain and Northern Ireland;;South-East Asia;;;Private;Private;;;;;;26000.0
 3583;Indonesia;South-East Asia;PT Bangka Malindo Lestari;Anglo-Eastern Plantations Plc;;Indonesia;United Kingdom of Great Britain and Northern Ireland;;South-East Asia;;;Private;Private;;;;;;9000.0
 3584;Indonesia;South-East Asia;PT Riau Agrindo Agung (RAA);Anglo-Eastern Plantations Plc;;Indonesia;United Kingdom of Great Britain and Northern Ireland;;South-East Asia;;;Private;Private;;;;;;15000.0
-3586;Papua New Guinea;Oceania;EMIRAU TRUST LIMITED;Wind Trader Limited;;Papua New Guinea;Australia;;Oceania;Oceania;;Private;Private;;Bamboo;;;;3384.0
 3587;Papua New Guinea;Oceania;Cassava Etagon Why Ltd;Changhae Ethanol Co., Ltd.;;Papua New Guinea;Korea, Dem. People's Rep.;;Oceania;;;Private;Private;;Cassava;;;;12913.0
 3590;Papua New Guinea;Oceania;Vanimo Jaya & One Uni Development Corporation;Vanimo Jaya Ltd;;Papua New Guinea;Malaysia;;Oceania;South-East Asia;;Private;Private;;;;;;47626.0
 3591;Papua New Guinea;Oceania;Perpetual Shipping Ltd;Portaferry Limited;;Papua New Guinea;Malaysia;;Oceania;South-East Asia;;Private;Private;;;;;;283.0
@@ -581,12 +582,12 @@ Deal Number;Target Country;Target Region;Investor 1;Investor 2;Investor 3;Invest
 3854;Gambia, The;;Unknown (Ovidiu Tender, in Gambia, 39901);Ovidiu Tender;;Gambia, The;Romania;;;Eastern Europe;;Private;Private;;Jatropha;;;;30000.0
 3855;Senegal;Sub-Saharan Africa;Unknown (Ovidiu Tender, in Senegal, 39900);Ovidiu Tender;;Senegal;Romania;;Sub-Saharan Africa;Eastern Europe;;Private;Private;;Jatropha;;;;100000.0
 3858;Sri Lanka;Southern Asia;Alpha and Omega Developers (Pvt) Ltd.;Vasudewan Rasaiya;;Sri Lanka;United States of America;;Southern Asia;;;Private;Private;;;;;;254.0
-3859;Indonesia;South-East Asia;PT Teguh Jayaprima Abadi;M.P. Evans Group PLC;;Indonesia;United Kingdom of Great Britain and Northern Ireland;;South-East Asia;;;Private;Private;;;;;;18600.0
+3859;Indonesia;South-East Asia;PT Teguh Jayaprima Abadi;M.P. Evans Group PLC;;Indonesia;United Kingdom of Great Britain and Northern Ireland;;South-East Asia;;;Private;Private;;;;;;5213.85
 3867;Congo, Dem. Rep.;;Congo  BioFuels (CBF);Hawkwood Capital LLC;;Congo, Dem. Rep.;United Kingdom of Great Britain and Northern Ireland;;;;;Private;Finance;;Rubber;Eucalyptus;;;5244.0
 3868;Indonesia;South-East Asia;PT Andalan Sukses Makmur (PT ASMR);IOI Corporation Berhad;;Indonesia;Malaysia;;South-East Asia;South-East Asia;;Private;Private;;;;;;6191.0
 3869;Indonesia;South-East Asia;Unknown (Kencana Agri Limited, in Indonesia, 37670);Kencana Agri Limited;;Indonesia;Singapore;;South-East Asia;South-East Asia;;Private;Private;;;;;;23000.0
 3873;Indonesia;South-East Asia;PT Sawit Kaltim Lestari;Kencana Agri Limited;;Indonesia;Singapore;;South-East Asia;South-East Asia;;Private;Private;;;;;;10622.81
-3874;Indonesia;South-East Asia;PT Andalas Wahana Sukses;TSH Resources Berhad;;Indonesia;Malaysia;;South-East Asia;South-East Asia;;Private;Private;;;;;;5180.0
+3874;Indonesia;South-East Asia;PT Andalas Wahana Sukses;TSH Resources Berhad;;Indonesia;Malaysia;;South-East Asia;South-East Asia;;Private;Private;;;;;;7435.0
 3878;Argentina;South America;Los Yaros Agropecuaria S.A.;DWS GALOF;;Argentina;Singapore;;South America;South-East Asia;;Private;Finance;;;;;;30000.0
 3880;Tanzania;Sub-Saharan Africa;Euro Vistaa (Tanzania) Ltd;Eurovistaa Trading Co. Ltd;;Tanzania;India;;Sub-Saharan Africa;Southern Asia;;Private;Unknown;;Corn;Maize;Cotton;;1301.0
 3881;Tanzania;Sub-Saharan Africa;FJS African Starch Development Co. Ltd.;Scheer Foundation;;Tanzania;United States of America;;Sub-Saharan Africa;;;Private;Private;;Cassava;;;;5000.0
@@ -604,7 +605,7 @@ Deal Number;Target Country;Target Region;Investor 1;Investor 2;Investor 3;Invest
 3915;Ghana;Sub-Saharan Africa;Formaco Company Ltd;Formako Farms;;Ghana;United Kingdom of Great Britain and Northern Ireland;;Sub-Saharan Africa;;;Private;Unknown;;Corn;Maize;Pineapple;;405.0
 3918;Guinea;Sub-Saharan Africa;Unknown (Agro Energy Développement, in Guinea, 39897);Agro Energy Développement;;Guinea;France;;Sub-Saharan Africa;Western Europe;;Private;Unknown;;Jatropha;;;;100000.0
 3920;Indonesia;South-East Asia;PT Temila Agro Abadi;Government of Malaysia;;Indonesia;Malaysia;;South-East Asia;South-East Asia;;Private;Government;;;;;;8193.0
-3921;Indonesia;South-East Asia;PT Landak Bhakti Palma;Government of Malaysia;;Indonesia;Malaysia;;South-East Asia;South-East Asia;;Private;Government;;Rubber;;;;12844.0
+3921;Indonesia;South-East Asia;PT Landak Bhakti Palma (PT LBP);Government of Malaysia;;Indonesia;Malaysia;;South-East Asia;South-East Asia;;Private;Government;;Rubber;;;;12844.0
 3924;Mozambique;Sub-Saharan Africa;Unknown (Development Agroindustrial Investment Spa, CASIS (Company Agro Social Igo Sammartini));Development Agroindustrial Investment Spa;;Mozambique;Italy;;Sub-Saharan Africa;Southern Europe;;Private;Unknown;;Rice;Wheat;Corn;;3000.0
 3925;Ethiopia;Sub-Saharan Africa;Lim Siow Jin Estate Sdn. Bhd. (Ethiopia Branch);Lim Siow Jin Estate;;Ethiopia;Malaysia;;Sub-Saharan Africa;South-East Asia;;Private;Unknown;;Corn;Maize;Rubber;;31000.0
 3927;Honduras;Central America;AZUNOSA;SabMiller;;Honduras;United Kingdom of Great Britain and Northern Ireland;;Central America;;;Private;Private;;;;;;4264.0
@@ -705,7 +706,7 @@ Deal Number;Target Country;Target Region;Investor 1;Investor 2;Investor 3;Invest
 4171;Brazil;South America;CalyxAgro in Brazil;Louis Dreyfus Group;"TRG Management LP (""TRG,"" d/b/a The Rohatyn Group)";Brazil;Netherlands;United States of America;South America;Western Europe;;Private;Private;Finance;Cotton;;;;10853.0
 4172;Brazil;South America;CalyxAgro in Brazil;Louis Dreyfus Group;"TRG Management LP (""TRG,"" d/b/a The Rohatyn Group)";Brazil;Netherlands;United States of America;South America;Western Europe;;Private;Private;Finance;Cotton;;;;8738.0
 4173;Brazil;South America;Fazenda Iowa Ltda;BXR Group;;Brazil;Netherlands;;South America;Western Europe;;Private;Finance;;Corn;Maize;Sorghum;;9000.0
-4176;Indonesia;South-East Asia;PT Sawit Jaya Abadi;Keswick Family;;Indonesia;;;South-East Asia;;;Private;Private;;;;;;1035.0
+4176;Indonesia;South-East Asia;PT Sawit Jaya Abadi;Keswick Family;;Indonesia;;;South-East Asia;;;Private;Private;;;;;;8500.0
 4177;Indonesia;South-East Asia;PT Cipta Agro Nusantara;Keswick Family;;Indonesia;;;South-East Asia;;;Private;Private;;;;;;1563.0
 4178;Indonesia;South-East Asia;PT Rimbunan Alam Sentosa;Keswick Family;;Indonesia;;;South-East Asia;;;Private;Private;;;;;;21289.0
 4179;Indonesia;South-East Asia;PT Suryaindah Nusantarapagi;Keswick Family;;Indonesia;;;South-East Asia;;;Private;Private;;;;;;6290.0
@@ -714,7 +715,7 @@ Deal Number;Target Country;Target Region;Investor 1;Investor 2;Investor 3;Invest
 4183;Indonesia;South-East Asia;PT Gunung Sejahtera Yoli Makmur;Keswick Family;;Indonesia;;;South-East Asia;;;Private;Private;;;;;;4398.0
 4184;Indonesia;South-East Asia;PT Persadabina Nusantaraabadi;Keswick Family;;Indonesia;;;South-East Asia;;;Private;Private;;;;;;2144.0
 4185;Indonesia;South-East Asia;PT Karyanusa Ekadaya (PT KED);Keswick Family;;Indonesia;;;South-East Asia;;;Private;Private;;;;;;1621.99
-4186;Indonesia;South-East Asia;PT Sumber Kharisma Persada;Keswick Family;;Indonesia;;;South-East Asia;;;Private;Private;;;;;;4313.0
+4186;Indonesia;South-East Asia;PT Sumber Kharisma Persada;Keswick Family;;Indonesia;;;South-East Asia;;;Private;Private;;;;;;7485.0
 4188;Indonesia;South-East Asia;PT Borneo Indah Marjaya (PT BIM);Keswick Family;;Indonesia;;;South-East Asia;;;Private;Private;;;;;;7359.0
 4190;Indonesia;South-East Asia;PT Cipta Narada Lestari;Keswick Family;;Indonesia;;;South-East Asia;;;Private;Private;;;;;;13853.0
 4191;Indonesia;South-East Asia;PT Subur Abadi Plantations;Keswick Family;;Indonesia;;;South-East Asia;;;Private;Private;;;;;;3190.0
@@ -764,7 +765,7 @@ Deal Number;Target Country;Target Region;Investor 1;Investor 2;Investor 3;Invest
 4396;Zambia;Sub-Saharan Africa;Zambika Agricultural Ltd;Ambika;;Zambia;Russian Federation;;Sub-Saharan Africa;;;Private;Unknown;;Corn;Maize;Tobacco;;1700.0
 4398;Zambia;Sub-Saharan Africa;Unknown (Herdon Investments);Herdon Investments;;Zambia;United Kingdom of Great Britain and Northern Ireland;;Sub-Saharan Africa;;;Private;Unknown;;;;;;650.0
 4399;Zambia;Sub-Saharan Africa;Unknown (Vixers Farming);Vixers Farming;;Zambia;Zimbabwe;;Sub-Saharan Africa;Sub-Saharan Africa;;Private;Unknown;;Wheat;Corn;Maize;;1200.0
-4405;Zambia;Sub-Saharan Africa;Munyati Farming Ltd;Munyati Farming Ltd;;Zambia;Zimbabwe;;Sub-Saharan Africa;Sub-Saharan Africa;;Private;Unknown;;Corn;Maize;;;3500.0
+4405;Zambia;Sub-Saharan Africa;Munyati Farming Ltd;Munyati Farming Ltd;;Zambia;Zimbabwe;;Sub-Saharan Africa;Sub-Saharan Africa;;Private;Unknown;;Corn;Maize;;;3000.0
 4407;Zambia;Sub-Saharan Africa;Unknown (Nkanga Farms Limited);Nkanga Farms Limited;;Zambia;Zimbabwe;;Sub-Saharan Africa;Sub-Saharan Africa;;Private;Unknown;;Cotton;;;;11000.0
 4411;Romania;Eastern Europe;SC Delta-Rom Agriculture LLC;Ener. Fin. s.r.l.;;Romania;;;Eastern Europe;;;Private;Unknown;;Wheat;Corn;Maize;;9998.0
 4412;Romania;Eastern Europe;Alsagro Farm LLC;Grassa Yves et fils SARL;;Romania;France;;Eastern Europe;Western Europe;;Private;Finance;;Wheat;Rapeseed;Barley;;4600.0
@@ -871,7 +872,7 @@ Deal Number;Target Country;Target Region;Investor 1;Investor 2;Investor 3;Invest
 4795;Ghana;Sub-Saharan Africa;Juaboso Agro Processing Company (JAPC);Unknown (Juaboso Agro Processing Company, 3713);;Ghana;Ghana;;Sub-Saharan Africa;Sub-Saharan Africa;;Private;Private;;Banana;;;;6000.0
 4803;Indonesia;South-East Asia;PT Susantri Permai (PT SP);Genting Group;;Indonesia;Malaysia;;South-East Asia;South-East Asia;;Private;Private;;;;;;15000.0
 4804;Indonesia;South-East Asia;PT Kapuas Maju Jaya (PT KMJ);Genting Group;;Indonesia;Malaysia;;South-East Asia;South-East Asia;;Private;Private;;;;;;17500.0
-4805;Indonesia;South-East Asia;PT Globalindo Agung Lestari;Genting Group;;Indonesia;Malaysia;;South-East Asia;South-East Asia;;Private;Private;;;;;;34270.0
+4805;Indonesia;South-East Asia;PT GlobalIndo Agung Lestari;Genting Group;;Indonesia;Malaysia;;South-East Asia;South-East Asia;;Private;Private;;;;;;34270.0
 4808;Indonesia;South-East Asia;PT Globalindo Mitra Abadi Lestari;Genting Group;;Indonesia;Malaysia;;South-East Asia;South-East Asia;;Private;Private;;;;;;13470.0
 4814;Romania;Eastern Europe;S.C. Maria Trading SRL;Jihad El Khalil;;Romania;Lebanon;;Eastern Europe;Western Asia;;Private;Private;;;;;;11612.0
 4815;Romania;Eastern Europe;S.C. Agro Chirnogi SA;Jihad El Khalil;;Romania;Lebanon;;Eastern Europe;Western Asia;;Private;Private;;Wheat;Corn;Maize;;9944.0
@@ -961,24 +962,22 @@ Deal Number;Target Country;Target Region;Investor 1;Investor 2;Investor 3;Invest
 5135;Sudan;Sub-Saharan Africa;Unknown (Shandong IETC);Shandong IETC;;Sudan;China;;Sub-Saharan Africa;Eastern Asia;;Private;Unknown;;Cotton;Peanut;Groundnut;1953;1953.0
 5136;Madagascar;Sub-Saharan Africa;Sugar Complant of Madagascar (SUCOMA);Government of China;;Madagascar;China;;Sub-Saharan Africa;Eastern Asia;;Private;Government;;Rice;;;;8900.0
 5137;Madagascar;Sub-Saharan Africa;Sugar Complant of Madagascar (SUCOMA);Government of China;;Madagascar;China;;Sub-Saharan Africa;Eastern Asia;;Private;Government;;;;;;14064.0
-5139;Vietnam;South-East Asia;Vietnamese-American Hotel And Resort, Ltd.;ITC Spectrum LLC;;Vietnam;United States of America;;South-East Asia;;;Private;Private;;;;;;325.0
+5139;Vietnam;South-East Asia;Vietnamese-American Hotel And Resort, Ltd.;ITC Spectrum LLC;;Vietnam;United States of America;;South-East Asia;;;Private;Private;;;;;;230.0
 5140;Nicaragua;Central America;Kukra Development Corporation S.A.;Grupo Industrial Agrosa;;Nicaragua;Costa Rica;;Central America;Central America;;Private;Private;;;;;;14370.0
 5147;Argentina;South America;Unknown (Agropecuaria Andorrana SA., in Argentina, 39052);Agropecuaria Andorrana SA.;;Argentina;Spain;;South America;Southern Europe;;Private;Private;;Wheat;Corn;Maize;;42384.0
 5158;Argentina;South America;Austin Powder Argentina SA.;Austin Powder International;;Argentina;United States of America;;South America;;;Private;Private;;;;;;818.0
-5169;Vietnam;South-East Asia;VinaCapital;Chow Tai Fook Enterprises Ltd.;;Vietnam;China, Hong Kong Special Administrative Region;;South-East Asia;;;Private;Private;;;;;;985.0
-5170;Vietnam;South-East Asia;New City Vietnam Ltd.;Hyundai Telecommunication Co., Ltd.;;Vietnam;Republic of Korea;;South-East Asia;;;Private;Private;;;;;;357.0
+5169;Vietnam;South-East Asia;Hoi An South Development Ltd. (HASD);VMS Group;;Vietnam;China, Hong Kong Special Administrative Region;;South-East Asia;;;Private;Finance;;;;;;985.0
 5171;Vietnam;South-East Asia;LONG DUC INVESTMENT CO., LTD. in Viet Nam;Sojitz Group;Daiwa House Industry Co., Ltd;Vietnam;Japan;Japan;South-East Asia;Eastern Asia;Eastern Asia;Private;Private;Private;;;;;270.0
 5174;Senegal;Sub-Saharan Africa;Unknown (Ferlo Gomme);Ferlo Gomme;;Senegal;Saudi Arabia;;Sub-Saharan Africa;Western Asia;;Private;Unknown;;Onion;;;;250.0
 5179;Vietnam;South-East Asia;Vietnam Singapore Industrial Park Joint Venture Co (VSIP JV Co);Mitsubishi Corp.;;Vietnam;Japan;;South-East Asia;Eastern Asia;;Private;Private;;;;;;1704.0
-5194;Vietnam;South-East Asia;Vietnam Singapore Industrial Park JV Co. Ltd.;Investment and Industrial Development Corporation ( Becamex IDC);;Vietnam;Vietnam;;South-East Asia;South-East Asia;;Private;Government;;;;;2045;2045.0
 5195;Vietnam;South-East Asia;Vietnam Singapore Industrial Park JV Co. Ltd.;Investment and Industrial Development Corporation ( Becamex IDC);;Vietnam;Vietnam;;South-East Asia;South-East Asia;;Private;Government;;;;;;700.0
 5196;Vietnam;South-East Asia;Vietnam Singapore Industrial Park JV Co. Ltd.;Investment and Industrial Development Corporation ( Becamex IDC);;Vietnam;Vietnam;;South-East Asia;South-East Asia;;Private;Government;;;;;;1600.0
 5197;Vietnam;South-East Asia;Vietnam Singapore Industrial Park JV Co. Ltd.;Investment and Industrial Development Corporation ( Becamex IDC);;Vietnam;Vietnam;;South-East Asia;South-East Asia;;Private;Government;;;;;;750.0
-5201;Vietnam;South-East Asia;Truong Thanh OJI Forest Planting Company Ltd.;Oji Paper Co Ltd;;Vietnam;Japan;;South-East Asia;Eastern Asia;;Private;Private;;;;;;16726.0
+5201;Vietnam;South-East Asia;Truong Thanh OJI Forest Planting Company Ltd.;Oji Paper Co Ltd;;Vietnam;Japan;;South-East Asia;Eastern Asia;;Private;Private;;;;;;17000.0
 5202;Vietnam;South-East Asia;C&N VINA Co.,LTD;;;Republic of Korea;;;;;;Private;;;;;;;392.28
 5252;Vietnam;South-East Asia;Unknown (Pacific Land Company Vietnam Ltd. , in Viet Nam, 39124);Pacific Land Company Vietnam Ltd.;;Vietnam;British Virgin Islands;;South-East Asia;;;Private;Private;;;;;;203.0
 5256;Vietnam;South-East Asia;Thang Long Industrial Park (Vinh Phuc) Corporation;Sumitomo Co.;;Vietnam;Japan;;South-East Asia;Eastern Asia;;Private;Private;;;;;;213.0
-5259;Vietnam;South-East Asia;Thang Long Industrial Park II Corporation;Sumitomo Co.;;Vietnam;Japan;;South-East Asia;Eastern Asia;;Private;Private;;;;;;346.0
+5259;Vietnam;South-East Asia;Thang Long Industrial Park II Corporation;Sumitomo Co.;;Vietnam;Japan;;South-East Asia;Eastern Asia;;Private;Private;;;;;;526.1
 5263;Vietnam;South-East Asia;FuGiang Co., Ltd;Rowi Investment Private Limited;Hon Hai Precision Industry Co., Ltd;Vietnam;Singapore;China;South-East Asia;South-East Asia;Eastern Asia;Private;Private;Private;;;;;350.0
 5285;Angola;Sub-Saharan Africa;Aldeia Nova project;Tahal Group;;Angola;Netherlands;;Sub-Saharan Africa;Western Europe;;Private;Unknown;;Corn;Maize;Pineapple;;5000.0
 5293;Tanzania;Sub-Saharan Africa;Silverlands Tanzania Limited;Silverstreet Capital;;Tanzania;Ireland;;Sub-Saharan Africa;Northern Europe;;Private;Finance;;;;;;2893.0
@@ -997,6 +996,7 @@ Deal Number;Target Country;Target Region;Investor 1;Investor 2;Investor 3;Invest
 5368;Colombia;South America;Major International Oil SA.;Catalyst Capital Group Inc.;;Panama;Canada;;Central America;Northern America;;Private;Private;;;;;;7526.0
 5369;Nicaragua;Central America;Unknown (Diego Rivera, in Nicaragua, 39221);Diego Rivera;;Nicaragua;Guatemala;;Central America;Central America;;Private;Private;;;;;;5000.0
 5370;Panama;Central America;Generadora del Itsmo SA. (GENISA);FMO (Netherlands Development Finance Company);;Panama;Netherlands;;Central America;Western Europe;;Private;Finance;;;;;;262.0
+5371;Ukraine;Eastern Europe;Druzhba Nova LLC;Kernel Holding S.A.;;Ukraine;Luxembourg;;Eastern Europe;Western Europe;;Private;Private;;Wheat;Corn;Maize;;183000.0
 5376;Nicaragua;Central America;Norteak Nicaragua SA.;Norteak;;Nicaragua;Norway;;Central America;Northern Europe;;Private;Private;;Teak;;;;2760.0
 5377;Ukraine;Eastern Europe;Valinor Public Ltd. in Ukraine;UkrLandFarming PLC;;Ukraine;Cyprus;;Eastern Europe;Western Asia;;Private;Private;;;;;;123000.0
 5379;Ukraine;Eastern Europe;Iskra PJSC;Western NIS Enterprise Fund;;Ukraine;United States of America;;Eastern Europe;;;Private;Government;;Wheat;Corn;Maize;;3650.0
@@ -1006,10 +1006,8 @@ Deal Number;Target Country;Target Region;Investor 1;Investor 2;Investor 3;Invest
 5386;Ukraine;Eastern Europe;Goodvalley Ukraine LLC;Ukraine Invest A/S;;Ukraine;Denmark;;Eastern Europe;Northern Europe;;Private;Private;;Wheat;Corn;Maize;;13014.0
 5397;North Macedonia;Southern Europe;Unknown(Sahara India Paniwar Ltd);Sahara India Pariwar Ltd;;North Macedonia;India;;Southern Europe;Southern Asia;;Private;Private;;;;;;240.0
 5400;Vietnam;South-East Asia;WHA Hemaraj Cienco 4 Joint Stock Company;Civil Engineering Construction Corporation No. 4 Ltd (CIENCO 4);;Vietnam;Vietnam;;South-East Asia;South-East Asia;;Private;Government;;;;;;498.0
-5402;Vietnam;South-East Asia;ExxonMobil Corp;;;United States of America;;;;;;Private;;;;;;;360.0
 5409;Vietnam;South-East Asia;Dinh Vu Industrial Zone JSC;Rent-A-Port Group;;Vietnam;Belgium;;South-East Asia;Western Europe;;Private;Private;;;;;;2223.0
 5410;Vietnam;South-East Asia;Nam Hong Jababeka Company-;Nam Hong Company Ltd;;Vietnam;Vietnam;;South-East Asia;South-East Asia;;Private;Private;;;;;;300.0
-5411;Vietnam;South-East Asia;Unknown ( Chuan Gia Bao Company, in Viet Nam, 39255);Chuan Gia Bao Company;;Vietnam;China;;South-East Asia;Eastern Asia;;Private;Unknown;;;;;;306.0
 5413;Mozambique;Sub-Saharan Africa;Ntacua Florestas de Zambezia;Green Resources AS;;Mozambique;Norway;;Sub-Saharan Africa;Northern Europe;;Private;Private;;Eucalyptus;Pine;;;9500.0
 5414;Senegal;Sub-Saharan Africa;Swami Agri;Senegindia SARL Ltd.;;Senegal;India;;Sub-Saharan Africa;Southern Asia;;Private;Private;;;;;;1000.0
 5449;Vietnam;South-East Asia;Dai Dang Construction and Investment Co., Ltd;Phu Lam Plastic Industry Co.,  Ltd.;;Vietnam;China;;South-East Asia;Eastern Asia;;Private;Private;;;;;;274.0
@@ -1176,7 +1174,6 @@ Deal Number;Target Country;Target Region;Investor 1;Investor 2;Investor 3;Invest
 6390;Lao PDR;;Sino-Lao Chilan Rubber Development Company;Government of Laos;;China;Lao PDR;;Eastern Asia;;;Government;Government;;Rubber;;;;20000.0
 6423;Lao PDR;;Savannakhet Sugar Corporation Ltd. (SSC);Government of Laos;;Lao PDR;Lao PDR;;;;;Private;Government;;;;;;12000.0
 6513;Lao PDR;;Far-East Industrial Company Limited;;;China, Hong Kong Special Administrative Region;;;;;;Private;;;;;;;250.0
-6516;Lao PDR;;Nam Sim Power Company;Finnish Fund for Development Cooperation (Finnfund);;Lao PDR;Finland;;;Northern Europe;;Private;Finance;;;;;;19620.0
 6518;Lao PDR;;Xekaman 3 Hydropower;Vietnam Rubber Group;;Lao PDR;Vietnam;;;South-East Asia;;Private;Government;;;;;;513.0
 6522;Lao PDR;;Nam Lik 1-2 Power Company;Electricité du Laos;;Lao PDR;Lao PDR;;;;;Private;Government;;;;;;4600.0
 6523;Lao PDR;;Nam Lik 1 Power Company (NL1PC);Electricité du Laos;;Lao PDR;Lao PDR;;;;;Private;Government;;;;;;1150.0
@@ -1196,7 +1193,7 @@ Deal Number;Target Country;Target Region;Investor 1;Investor 2;Investor 3;Invest
 6596;Lao PDR;;Nam Ngiep 2 Power Company Limited (NNP2PC);Electricité du Laos;;Lao PDR;Lao PDR;;;;;Government;Government;;;;;;1000.0
 6598;Lao PDR;;Xe-Pian Xe-Namnoy Power Company Limited;Korea Western Power Company Limited (KOWEPO);;Lao PDR;Republic of Korea;;;;;Private;Private;;;;;;5598.0
 6602;Lao PDR;;Hongsa Power Company Limited;Ratchaburi Electricity Generating Holding PLC;;Lao PDR;Thailand;;;South-East Asia;;Private;Private;;;;;;7640.0
-6605;Lao PDR;;Lao-Jagro Development XiengKhouang Co., Ltd.;Vietnam Dairy Products Joint Stock Company (Vinamilk);;Lao PDR;Vietnam;;;South-East Asia;;Private;Private;;;;;;5000.0
+6605;Lao PDR;;Lao-Jagro Development XiengKhouang Co., Ltd.;Vietnam Dairy Products Joint Stock Company (Vinamilk);;Lao PDR;Vietnam;;;South-East Asia;;Private;Private;;Rice;Barley;;;5000.0
 6610;Ukraine;Eastern Europe;Agro LV Limited LLC;Public Investment Fund (PIF) of Saudi Arabia;;Ukraine;Saudi Arabia;;Eastern Europe;Western Asia;;Private;Government;;Wheat;Corn;Maize;;45000.0
 6611;Ukraine;Eastern Europe;Elifibr LLC;Michel Tereshchenko;;Ukraine;France;;Eastern Europe;Western Europe;;Private;Private;;Wheat;Corn;Maize;;3600.0
 6612;Ukraine;Eastern Europe;Vesele-Agro LLC;NCH Capital Inc.;;Ukraine;United States of America;;Eastern Europe;;;Private;Private;;Wheat;Corn;Maize;;5314.72
@@ -1244,7 +1241,6 @@ Deal Number;Target Country;Target Region;Investor 1;Investor 2;Investor 3;Invest
 6708;Ukraine;Eastern Europe;Dryphholm Farming IE;Kintayer KTF LLC;;Ukraine;Hungary;;Eastern Europe;Eastern Europe;;Private;Private;;Wheat;Rapeseed;;;971.0
 6709;Ukraine;Eastern Europe;Kischentsi LLC;Berend Popke van der Velde;;Ukraine;Netherlands;;Eastern Europe;Western Europe;;Private;Private;;Wheat;Corn;Maize;;15088.0
 6716;Philippines;South-East Asia;Sumifru Philippines Corporation;Thornton Venture Limited;;Philippines;United Kingdom of Great Britain and Northern Ireland;;South-East Asia;;;Private;Private;;Banana;;;;3200.0
-6727;Indonesia;South-East Asia;PT Papua Agro Lestari;Korindo Group;;Indonesia;Indonesia;;South-East Asia;South-East Asia;;Unknown;Private;;;;;;20662.0
 6729;Ukraine;Eastern Europe;Mriya Farming Bukovyna LLC;Public Investment Fund (PIF) of Saudi Arabia;;Ukraine;Saudi Arabia;;Eastern Europe;Western Asia;;Private;Government;;Wheat;Corn;Maize;;19287.4
 6749;Ghana;Sub-Saharan Africa;Ghalia (Ghana) Ltd.;Unknown (Ghana);;Ghana;Ghana;;Sub-Saharan Africa;Sub-Saharan Africa;;Unknown;Unknown;;Coffee;;;;481.9
 6751;Ghana;Sub-Saharan Africa;Sam Valley Farms Ltd;Trasacco group;;Ghana;Italy;;Sub-Saharan Africa;Southern Europe;;Unknown;Private;;Pineapple;;;;1000.0
@@ -1264,6 +1260,7 @@ Deal Number;Target Country;Target Region;Investor 1;Investor 2;Investor 3;Invest
 6815;Serbia;Southern Europe;Poljoprivredna Korporacija Beograd (PKB) AD;Al Dahra Holding LLC;;Serbia;United Arab Emirates;;Southern Europe;Western Asia;;Private;Private;;Wheat;Corn;Maize;;21000.0
 6819;Serbia;Southern Europe;PP Feketic a.d.;Baltic Property Investments LTD;;Serbia;Ireland;;Southern Europe;Northern Europe;;Private;Finance;;;;;;1050.0
 6820;Serbia;Southern Europe;PP Vojvodina a.d.;Baltic Property Investments LTD;;Serbia;Ireland;;Southern Europe;Northern Europe;;Private;Finance;;;;;;1400.0
+6821;Tanzania;Sub-Saharan Africa;Rungwe Avocado Company Ltd;Maris Capital;;Tanzania;United Kingdom of Great Britain and Northern Ireland;;Sub-Saharan Africa;;;Private;Finance;;;;;;300.0
 6845;Tanzania;Sub-Saharan Africa;Africado Ltd;AgDevCo;;Tanzania;United Kingdom of Great Britain and Northern Ireland;;Sub-Saharan Africa;;;Unknown;Private;;;;;;310.0
 6849;Brazil;South America;Bracell;Grupo Royal Golden Eagle RGE;;Brazil;Singapore;;South America;South-East Asia;;Private;Private;;Eucalyptus;;;;1744.0
 6850;Serbia;Southern Europe;PP Ratkovo d.o.o.;Zito Group;;Serbia;Croatia;;Southern Europe;Southern Europe;;Private;Unknown;;;;;2000;2000.0
@@ -1285,7 +1282,7 @@ Deal Number;Target Country;Target Region;Investor 1;Investor 2;Investor 3;Invest
 6883;Brazil;South America;Bracell;Grupo Royal Golden Eagle RGE;;Brazil;Singapore;;South America;South-East Asia;;Private;Private;;Eucalyptus;;;;429.0
 6884;Brazil;South America;Bracell;Grupo Royal Golden Eagle RGE;;Brazil;Singapore;;South America;South-East Asia;;Private;Private;;Eucalyptus;;;1928;1928.0
 6885;Brazil;South America;Bracell;Grupo Royal Golden Eagle RGE;;Brazil;Singapore;;South America;South-East Asia;;Private;Private;;Eucalyptus;;;;798.0
-6887;Brazil;South America;Bracell;Grupo Royal Golden Eagle RGE;;Brazil;Singapore;;South America;South-East Asia;;Private;Private;;Eucalyptus;;;;2693.0
+6887;Brazil;South America;Bracell;Grupo Royal Golden Eagle RGE;;Brazil;Singapore;;South America;South-East Asia;;Private;Private;;Eucalyptus;;;;5242.0
 6888;Brazil;South America;Bracell;Grupo Royal Golden Eagle RGE;;Brazil;Singapore;;South America;South-East Asia;;Private;Private;;Eucalyptus;;;;212.0
 6889;Brazil;South America;Bracell;Grupo Royal Golden Eagle RGE;;Brazil;Singapore;;South America;South-East Asia;;Private;Private;;Eucalyptus;;;;1823.0
 6890;Brazil;South America;Bracell;Grupo Royal Golden Eagle RGE;;Brazil;Singapore;;South America;South-East Asia;;Private;Private;;Eucalyptus;;;;810.0
@@ -1324,7 +1321,7 @@ Deal Number;Target Country;Target Region;Investor 1;Investor 2;Investor 3;Invest
 7035;Russian Federation;;Lotte International Mikhailovka LLC;Lotte Group;;Russian Federation;Republic of Korea;;;;;Unknown;Finance;;Wheat;;;;661.0
 7036;Russian Federation;;Agro-Oscol CJSC;RKS Agrarbeteiligungs GmbH;;Russian Federation;Germany;;;Western Europe;;Private;Private;;Wheat;Corn;Maize;;36200.0
 7037;Russian Federation;;Agro-Ostrogozhsk CJSC;RKS Agrarbeteiligungs GmbH;;Russian Federation;Germany;;;Western Europe;;Unknown;Private;;Wheat;Corn;Maize;;13000.0
-7039;Ukraine;Eastern Europe;Novi Mosty LLC;AGT Capital Management Ltd.;;Ukraine;Cyprus;;Eastern Europe;Western Asia;;Unknown;Unknown;;;;;;1826.0
+7039;Ukraine;Eastern Europe;Novi Mosty LLC;AGT Capital Management Ltd.;;Ukraine;Cyprus;;Eastern Europe;Western Asia;;Unknown;Unknown;;;;;;1438.57
 7040;Ukraine;Eastern Europe;Victoria-Agro LLC;AGT Capital Management Ltd.;;Ukraine;Cyprus;;Eastern Europe;Western Asia;;Unknown;Unknown;;;;;;1581.0
 7043;Ukraine;Eastern Europe;PAE Ukraine;AGT Capital Management Ltd.;;Ukraine;Cyprus;;Eastern Europe;Western Asia;;Unknown;Unknown;;Wheat;Corn;Maize;1997;1997.0
 7044;Ukraine;Eastern Europe;Ukrzernoprom-Shevchenkove LLC;AGT Capital Management Ltd.;;Ukraine;Cyprus;;Eastern Europe;Western Asia;;Private;Unknown;;Wheat;Corn;Maize;;3418.2
@@ -1580,7 +1577,6 @@ Deal Number;Target Country;Target Region;Investor 1;Investor 2;Investor 3;Invest
 8165;Cambodia;South-East Asia;Longmate Agriculture Co Ltd;Unknown (Longmate Agriculture);;Cambodia;China;;South-East Asia;Eastern Asia;;Private;Private;;Banana;;;;400.0
 8176;Indonesia;South-East Asia;PT. Karya Makmur Bahagia (PT KMB);IOI Corporation Berhad;;Indonesia;Malaysia;;South-East Asia;South-East Asia;;Private;Private;;;;;;15056.31
 8183;Ukraine;Eastern Europe;Oliynykova Sloboda LLC;Agromino A/S;;Ukraine;Denmark;;Eastern Europe;Northern Europe;;Private;Private;;Wheat;Corn;Maize;;592.0
-8198;Indonesia;South-East Asia;PT. Berkat Cipta Abadi;Korindo Group;;Indonesia;Indonesia;;South-East Asia;South-East Asia;;Private;Private;;;;;;14525.0
 8205;Myanmar;South-East Asia;Jinhgpaw Nadi;;;;;;;;;Unknown;;;Banana;;;;202.0
 8210;Indonesia;South-East Asia;PT. Kalimantan Sawit Kusuma;Cargill;;Indonesia;United States of America;;South-East Asia;;;Unknown;Private;;;;;;1391.0
 8213;Indonesia;South-East Asia;PT Windu Nabatindo Lestari (PT WNL);IOI Corporation Berhad;;Indonesia;Malaysia;;South-East Asia;South-East Asia;;Private;Private;;;;;;12000.0
@@ -1597,7 +1593,6 @@ Deal Number;Target Country;Target Region;Investor 1;Investor 2;Investor 3;Invest
 8261;Philippines;South-East Asia;Green Future Innovations Inc. (GFII);Itochu Corporation;;Philippines;Japan;;South-East Asia;Eastern Asia;;Private;Private;;;;;;10000.0
 8277;Ukraine;Eastern Europe;Mriya Farming Lviv LLC;Public Investment Fund (PIF) of Saudi Arabia;;Ukraine;Saudi Arabia;;Eastern Europe;Western Asia;;Private;Government;;Rapeseed;;;;7692.0
 8279;Ukraine;Eastern Europe;Agrovit LLC;SAS Investcompagnie;;Ukraine;France;;Eastern Europe;Western Europe;;Private;Finance;;Wheat;Corn;Maize;;5265.0
-8288;Indonesia;South-East Asia;PT. Tunas Sawaerma;Korindo Group;;Indonesia;Indonesia;;South-East Asia;South-East Asia;;Private;Private;;;;;;19486.0
 8344;Ukraine;Eastern Europe;Agroprime Holding LLC;SAS Investcompagnie;;Ukraine;France;;Eastern Europe;Western Europe;;Private;Finance;;Wheat;Rapeseed;Barley;;22380.0
 8346;Ukraine;Eastern Europe;Agricor Holding LLC;SAS Investcompagnie;;Ukraine;France;;Eastern Europe;Western Europe;;Private;Finance;;Wheat;Corn;Maize;;34831.0
 8349;Bulgaria;Eastern Europe;Bulland Investment REIT;Euroins Romania Asigurare-Reasigurare S.A.;;Bulgaria;Romania;;Eastern Europe;Eastern Europe;;Finance;Private;;;;;;254.0
@@ -1640,6 +1635,7 @@ Deal Number;Target Country;Target Region;Investor 1;Investor 2;Investor 3;Invest
 8669;Senegal;Sub-Saharan Africa;Quality Fruit (Senegal);Wouda invest B.V;;Senegal;Netherlands;;Sub-Saharan Africa;Western Europe;;Private;Finance;;Corn;Maize;Banana;;400.0
 8679;Nigeria;Sub-Saharan Africa;Valentine Chickens;World Bank;;Nigeria;United States of America;;Sub-Saharan Africa;;;Private;Finance;;Corn;Maize;Cassava;;5000.0
 8680;Nigeria;Sub-Saharan Africa;Confluence Sugar Nigeria Limited;International Trans Oil Corporation;;Nigeria;United States of America;;Sub-Saharan Africa;;;Private;Private;;;;;;32000.0
+8684;Ukraine;Eastern Europe;Agroinvestkontakt LLC;ZH Capital Ltd;;Ukraine;United Kingdom of Great Britain and Northern Ireland;;Eastern Europe;;;Private;Private;;Wheat;Corn;Maize;;6963.2
 8687;Ukraine;Eastern Europe;Agroinvestzerno LLC;ZH Capital Ltd;;Ukraine;United Kingdom of Great Britain and Northern Ireland;;Eastern Europe;;;Private;Private;;Wheat;Corn;Maize;;1762.0
 8690;Ukraine;Eastern Europe;Кyrulovetske and C LLC;ZH Capital Ltd;;Ukraine;United Kingdom of Great Britain and Northern Ireland;;Eastern Europe;;;Private;Private;;Wheat;Corn;Maize;;1872.0
 8710;Mozambique;Sub-Saharan Africa;Westfalia Fruto Mocambique Ltda;AgDevCo;;Mozambique;United Kingdom of Great Britain and Northern Ireland;;Sub-Saharan Africa;;;Private;Private;;;;;;1000.0
@@ -1679,7 +1675,7 @@ Deal Number;Target Country;Target Region;Investor 1;Investor 2;Investor 3;Invest
 8766;Russian Federation;;Branch of JSC Ilim Group in Koryazhma Region;Ilim SA;;Russian Federation;Switzerland;;;Western Europe;;Unknown;Private;;;;;;19401.0
 8767;Egypt, Arab Rep.;;Lekela Egypt Wind Power BOO S.A.E;Abu Dhabi Future Energy Company (Masdar);;Egypt, Arab Rep.;United Arab Emirates;;;Western Asia;;Private;Government;;;;;;32800.0
 8768;Russian Federation;;Branch of JSC Ilim Group in Koryazhma Region;Ilim SA;;Russian Federation;Switzerland;;;Western Europe;;Unknown;Private;;;;;;108597.0
-8774;Indonesia;South-East Asia;PT. Wilmar Sambas Plantation (PT WSP);;;Indonesia;;;South-East Asia;;;Private;;;;;;;14100.0
+8774;Indonesia;South-East Asia;PT. Wilmar Sambas Plantation (PT WSP);Kuok Group;;Indonesia;Malaysia;;South-East Asia;South-East Asia;;Private;Private;;;;;;14100.0
 8781;Brazil;South America;Neoenergia S.A.;Grupo Iberdrola;;Brazil;Spain;;South America;Southern Europe;;Private;Private;;;;;;854.0
 8782;Brazil;South America;Neoenergia S.A.;Grupo Iberdrola;;Brazil;Spain;;South America;Southern Europe;;Private;Private;;;;;;500.0
 8785;Uzbekistan;Central Asia;Tashkent Сotton Textile Cluster LLC;Paraglide Limited;;Uzbekistan;United Kingdom of Great Britain and Northern Ireland;;Central Asia;;;Unknown;Unknown;;Rice;Cotton;;;28000.0
@@ -1972,9 +1968,7 @@ Deal Number;Target Country;Target Region;Investor 1;Investor 2;Investor 3;Invest
 10054;Brazil;South America;Atlantic Energias Renovaveis S.A.;CDC Group plc;;Brazil;United Kingdom of Great Britain and Northern Ireland;;South America;;;Private;Government;;;;;;3552.5
 10063;Brazil;South America;Voltalia S/A;;;France;;;Western Europe;;;Private;;;;;;;3590.0
 10067;Argentina;South America;Azufre S.A.;;;Argentina;;;South America;;;Private;;;;;;;12351.0
-10073;Indonesia;South-East Asia;PT. Lam Teh;;;Indonesia;;;South-East Asia;;;Private;;;Tea;;;;1184.01
 10091;Indonesia;South-East Asia;PT Loka Indah Lestari;;;Indonesia;;;South-East Asia;;;Private;;;;;;;16088.92
-10136;Indonesia;South-East Asia;PT. Korindo Ariabima Sari;Korindo Group;;Indonesia;Indonesia;;South-East Asia;South-East Asia;;Private;Private;;;;;;98666.87
 10140;Indonesia;South-East Asia;PT. Bumi Mas Agro;M.P. Evans Group PLC;;Indonesia;United Kingdom of Great Britain and Northern Ireland;;South-East Asia;;;Private;Private;;;;;;8240.0
 10149;Indonesia;South-East Asia;Badan Pelaksana Otorita Labuan Bajo Flores (BPOLBF);;;Indonesia;;;South-East Asia;;;Government;;;;;;;129609.0
 10152;Lao PDR;;Zhongtian Luye;;;China;;;Eastern Asia;;;Private;;;Rubber;;;;511.0
@@ -2370,13 +2364,17 @@ Deal Number;Target Country;Target Region;Investor 1;Investor 2;Investor 3;Invest
 11846;Ukraine;Eastern Europe;DTEK Poltavska wind farm LLC;DTEK RENEWABLES FINANCE B.V.;;Ukraine;Netherlands;;Eastern Europe;Western Europe;;Private;Private;;;;;;3557.09
 11866;Sierra Leone;Sub-Saharan Africa;Mangrove Conservation (SL) Limited;Rewilding Company;;Sierra Leone;United Kingdom of Great Britain and Northern Ireland;;Sub-Saharan Africa;;;Private;Private;;;;;;18000.0
 11868;South Africa;Sub-Saharan Africa;Few & Far LLC;;;United States of America;;;;;;Private;;;;;;;100983.0
+11871;Madagascar;Sub-Saharan Africa;Societe JTF Madagascar SARL;Tozzi Renewable Energy;;Madagascar;Italy;;Sub-Saharan Africa;Southern Europe;;Private;Private;;Corn;Maize;Jatropha;;10559.0
 11875;Tanzania;Sub-Saharan Africa;Tausi Forests Limited;New Forests Company Holdings;;United Kingdom of Great Britain and Northern Ireland;United Kingdom of Great Britain and Northern Ireland;;;;;Private;Private;;;;;;39000.0
 11891;Congo, Dem. Rep.;;Taranis Operations Limited;Perenco Oil and Gas Co.;;United Kingdom of Great Britain and Northern Ireland;France;;;Western Europe;;Private;Private;;;;;;182751.0
 11892;Congo, Dem. Rep.;;Taranis Operations Limited;Perenco Oil and Gas Co.;;United Kingdom of Great Britain and Northern Ireland;France;;;Western Europe;;Private;Private;;;;;;217929.0
 11898;Ukraine;Eastern Europe;Yuzhne Energy LLC;Longyuan Power Overseas Investment Co. LTD;;China, Hong Kong Special Administrative Region;China;;;Eastern Asia;;Private;Government;;;;;;304.21
 11902;Philippines;South-East Asia;Alba Viento Power Corporation;Brookfield Asset Management;;Philippines;Canada;;South-East Asia;Northern America;;Private;Finance;;;;;;4698.0
+11915;Egypt, Arab Rep.;;Dandara Solar Power S.A.E;Scatec ASA;;Egypt, Arab Rep.;Norway;;;Northern Europe;;Private;Private;;;;;;2335.0
+11918;Tanzania;Sub-Saharan Africa;SFI Tanzania limited;Sustainable Forestry Investments B.V.;;Tanzania;Netherlands;;Sub-Saharan Africa;Western Europe;;Private;Private;;Teak;Eucalyptus;;;9145.0
 11929;Ukraine;Eastern Europe;Atlas Global Energy LLC;Age Investment Holding B.V.;;Ukraine;Netherlands;;Eastern Europe;Western Europe;;Private;Private;;;;;;309.09
 11948;Ukraine;Eastern Europe;Ovidiopol Energy LLC;Notus Energy;;Ukraine;Germany;;Eastern Europe;Western Europe;;Private;Private;;;;;;554.32
+11951;Zambia;Sub-Saharan Africa;Nava Avocado Limited;Nava Bharat Ventures Limited;;Zambia;India;;Sub-Saharan Africa;Southern Asia;;Private;Private;;;;;;2300.0
 11966;Mongolia;Eastern Asia;Clean Energy LLC;FMO (Netherlands Development Finance Company);;Mongolia;Netherlands;;Eastern Asia;Western Europe;;Private;Finance;;;;;;30000.0
 11990;Egypt, Arab Rep.;;Scatec ASA;;;Norway;;;Northern Europe;;;Private;;;;;;;9000.0
 12025;Ukraine;Eastern Europe;Progresivka SPP;Progressovka Solar B.V.;;Ukraine;Netherlands;;Eastern Europe;Western Europe;;Private;Private;;;;;;200.0
@@ -2384,3 +2382,13 @@ Deal Number;Target Country;Target Region;Investor 1;Investor 2;Investor 3;Invest
 12032;Kazakhstan;Central Asia;Dutch Green Project Management B.V.;Green Earth Group N.V.;;Netherlands;Netherlands;;Western Europe;Western Europe;;Private;Private;;;;;;10000.0
 12059;Ukraine;Eastern Europe;Mriia ALLC;Agroton Public Limited;;Ukraine;Cyprus;;Eastern Europe;Western Asia;;Private;Private;;Wheat;Corn;Maize;;19653.3
 12061;Ukraine;Eastern Europe;Agropolis LLC;Enselco Holding Limited;;Ukraine;Cyprus;;Eastern Europe;Western Asia;;Private;Private;;Wheat;;;;15961.0
+12067;Brazil;South America;Nuveen;Teachers Insurance and Annuity Association of America (TIAA);;United Kingdom of Great Britain and Northern Ireland;United States of America;;;;;Private;Private;;;;;;4827.0
+12068;Brazil;South America;Nuveen;Teachers Insurance and Annuity Association of America (TIAA);;United Kingdom of Great Britain and Northern Ireland;United States of America;;;;;Private;Private;;;;;;7000.0
+12069;Brazil;South America;Nuveen;Teachers Insurance and Annuity Association of America (TIAA);;United Kingdom of Great Britain and Northern Ireland;United States of America;;;;;Private;Private;;;;;;5533.0
+12070;Brazil;South America;Nuveen;Teachers Insurance and Annuity Association of America (TIAA);;United Kingdom of Great Britain and Northern Ireland;United States of America;;;;;Private;Private;;;;;;7639.0
+12071;Brazil;South America;Nuveen;Teachers Insurance and Annuity Association of America (TIAA);;United Kingdom of Great Britain and Northern Ireland;United States of America;;;;;Private;Private;;;;;;4145.0
+12072;Brazil;South America;Nuveen;Teachers Insurance and Annuity Association of America (TIAA);;United Kingdom of Great Britain and Northern Ireland;United States of America;;;;;Private;Private;;;;;2022;2022.0
+12073;Brazil;South America;Nuveen;Teachers Insurance and Annuity Association of America (TIAA);;United Kingdom of Great Britain and Northern Ireland;United States of America;;;;;Private;Private;;;;;;3031.0
+12074;Brazil;South America;Nuveen;Teachers Insurance and Annuity Association of America (TIAA);;United Kingdom of Great Britain and Northern Ireland;United States of America;;;;;Private;Private;;;;;;856.0
+12075;Brazil;South America;Nuveen;Teachers Insurance and Annuity Association of America (TIAA);;United Kingdom of Great Britain and Northern Ireland;United States of America;;;;;Private;Private;;;;;;1607.0
+12076;Brazil;South America;Nuveen;Teachers Insurance and Annuity Association of America (TIAA);;United Kingdom of Great Britain and Northern Ireland;United States of America;;;;;Private;Private;;Eucalyptus;;;;5360.0
