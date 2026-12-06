@@ -1,4 +1,5 @@
 {
+  "upkeep": {"mode": "living", "refresh": "monthly", "workflow": ".github/workflows/download_data.yml"},
   "name": "land-deals",
   "title": "Land Deal Data",
   "description": "A dataset containing information about land deals, including target country, region, investors, crops, and deal size in hectares.",
