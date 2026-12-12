@@ -220,6 +220,13 @@
               "title": "Million hectares"
             }
           ]
+        },
+        "data": {
+          "url": "https://raw.githubusercontent.com/datasets/land-matrix/main/data/database.csv",
+          "format": {
+            "type": "dsv",
+            "delimiter": ";"
+          }
         }
       }
     }
