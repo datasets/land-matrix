@@ -131,13 +131,13 @@
     {
       "name": "hectares-by-target-country",
       "title": "Almost two-fifths of the land in large land deals is in Russia",
-      "description": "Total area of recorded land deals in the 10 countries with the most land in deals, in millions of hectares.",
+      "description": "Total area of recorded land deals in the 10 countries with the most land in deals.",
       "specType": "plot",
       "spec": {
         "height": 340,
         "marginLeft": 130,
         "x": {
-          "label": "Land in deals (hectares)",
+          "label": "Land in deals (hectares; M = million)",
           "tickFormat": "~s",
           "grid": true
         },
@@ -162,7 +162,8 @@
             "x": "Hectares",
             "y": "Target Country",
             "fill": "#111827",
-            "tip": false
+            "tip": false,
+            "stroke": "#111827"
           }
         ]
       },
