@@ -1,8 +1,12 @@
 {
-  "upkeep": {"mode": "living", "refresh": "monthly", "workflow": ".github/workflows/download_data.yml"},
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "workflow": ".github/workflows/download_data.yml"
+  },
   "name": "land-deals",
-  "title": "Land Deal Data",
-  "description": "A dataset containing information about land deals, including target country, region, investors, crops, and deal size in hectares.",
+  "title": "Large Land Deals around the World",
+  "description": "About 2,400 large land deals cover 60 million hectares, an area larger than mainland France, and almost two-fifths of that land is in Russia. Deals of 200 hectares or more since 2000, mostly in low and middle-income countries, with target country, investors, crops and size, from the Land Matrix.",
   "version": "2025",
   "licenses": [
     {
@@ -13,8 +17,9 @@
   ],
   "sources": [
     {
-      "name": "User Provided Data",
-      "title": "Data compiled by the user"
+      "name": "Land Matrix",
+      "path": "https://landmatrix.org/",
+      "title": "Land Matrix"
     }
   ],
   "resources": [
@@ -121,5 +126,102 @@
     "hectares"
   ],
   "last_updated": "2025-04-11",
-  "collection": "land-data"
+  "collection": "land-data",
+  "views": [
+    {
+      "name": "hectares-by-target-country",
+      "title": "Almost two-fifths of the land in large land deals is in Russia",
+      "description": "Total area of recorded land deals by target country, top 10, in millions of hectares.",
+      "resources": [
+        "land-deals"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 320,
+        "transform": [
+          {
+            "calculate": "toNumber(datum.Hectares)",
+            "as": "ha"
+          },
+          {
+            "filter": "isValid(datum.ha) && isFinite(datum.ha)"
+          },
+          {
+            "aggregate": [
+              {
+                "op": "sum",
+                "field": "ha",
+                "as": "total"
+              }
+            ],
+            "groupby": [
+              "Target Country"
+            ]
+          },
+          {
+            "window": [
+              {
+                "op": "row_number",
+                "as": "rank"
+              }
+            ],
+            "sort": [
+              {
+                "field": "total",
+                "order": "descending"
+              }
+            ]
+          },
+          {
+            "filter": "datum.rank <= 10"
+          },
+          {
+            "calculate": "datum.total / 1e6",
+            "as": "millions"
+          },
+          {
+            "calculate": "datum['Target Country']",
+            "as": "country"
+          }
+        ],
+        "mark": {
+          "type": "bar",
+          "color": "#111827"
+        },
+        "encoding": {
+          "y": {
+            "field": "country",
+            "type": "nominal",
+            "sort": "-x",
+            "axis": {
+              "title": null
+            }
+          },
+          "x": {
+            "field": "millions",
+            "type": "quantitative",
+            "axis": {
+              "title": "Land in deals (million hectares)",
+              "grid": true,
+              "tickCount": 6
+            }
+          },
+          "tooltip": [
+            {
+              "field": "country",
+              "type": "nominal",
+              "title": "Target country"
+            },
+            {
+              "field": "millions",
+              "type": "quantitative",
+              "format": ".1f",
+              "title": "Million hectares"
+            }
+          ]
+        }
+      }
+    }
+  ]
 }

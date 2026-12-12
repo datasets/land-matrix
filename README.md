@@ -1,6 +1,8 @@
 <a className="gh-badge" href="https://datahub.io/core/land-matrix"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-The Land Matrix dataset is a comprehensive global database of large-scale land acquisitions and leases. It provides detailed records documenting land deals since 2000, focusing on transactions that involve the conversion of land from local community use or important ecosystem service provision to commercial production.
+About 2,400 large land deals cover 60 million hectares, an area larger than mainland France, and almost two-fifths of that land is in Russia.
+
+The Land Matrix dataset is a global database of large-scale land acquisitions and leases. It provides detailed records documenting land deals since 2000, focusing on transactions that involve the conversion of land from local community use or important ecosystem service provision to commercial production.
 
 ## Data
 
