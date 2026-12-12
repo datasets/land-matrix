@@ -132,75 +132,41 @@
       "name": "hectares-by-target-country",
       "title": "Almost two-fifths of the land in large land deals is in Russia",
       "description": "Total area of recorded land deals in the 10 countries with the most land in deals, in millions of hectares.",
-      "resources": [
-        "land-deals"
-      ],
-      "specType": "vega-lite",
+      "specType": "plot",
       "spec": {
-        "width": "container",
-        "height": 320,
-        "transform": [
-          {
-            "filter": {
-              "field": "Target Country",
-              "oneOf": [
-                "Russian Federation",
-                "Brazil",
-                "Indonesia",
-                "Ukraine",
-                "Papua New Guinea",
-                "South Sudan",
-                "Guyana",
-                "Argentina",
-                "Congo, Dem. Rep.",
-                "Mozambique"
-              ]
-            }
-          },
-          {
-            "calculate": "datum.Hectares / 1e6",
-            "as": "millions"
-          }
-        ],
-        "mark": {
-          "type": "bar",
-          "color": "#111827"
+        "height": 340,
+        "marginLeft": 130,
+        "x": {
+          "label": "Land in deals (hectares)",
+          "tickFormat": "~s",
+          "grid": true
         },
-        "encoding": {
-          "y": {
-            "field": "Target Country",
-            "type": "nominal",
-            "sort": "-x",
-            "axis": {
-              "title": null
-            }
-          },
-          "x": {
-            "field": "millions",
-            "aggregate": "sum",
-            "type": "quantitative",
-            "axis": {
-              "title": "Land in deals (million hectares)",
-              "grid": true,
-              "tickCount": 6
-            }
-          },
-          "tooltip": [
-            {
-              "field": "Target Country",
-              "type": "nominal",
-              "title": "Target country"
-            },
-            {
-              "field": "millions",
-              "aggregate": "sum",
-              "type": "quantitative",
-              "format": ".1f",
-              "title": "Million hectares"
-            }
-          ]
-        }
-      }
+        "y": {
+          "domain": [
+            "Russian Federation",
+            "Brazil",
+            "Indonesia",
+            "Ukraine",
+            "Papua New Guinea",
+            "South Sudan",
+            "Guyana",
+            "Argentina",
+            "Congo, Dem. Rep.",
+            "Mozambique"
+          ],
+          "label": null
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "Hectares",
+            "y": "Target Country",
+            "fill": "#111827",
+            "tip": false
+          }
+        ]
+      },
+      "resourceName": "land-deals"
     }
   ]
 }
