@@ -131,7 +131,7 @@
     {
       "name": "hectares-by-target-country",
       "title": "Almost two-fifths of the land in large land deals is in Russia",
-      "description": "Total area of recorded land deals by target country, top 10, in millions of hectares.",
+      "description": "Total area of recorded land deals in the 10 countries with the most land in deals, in millions of hectares.",
       "resources": [
         "land-deals"
       ],
@@ -141,48 +141,25 @@
         "height": 320,
         "transform": [
           {
-            "calculate": "toNumber(datum.Hectares)",
-            "as": "ha"
+            "filter": {
+              "field": "Target Country",
+              "oneOf": [
+                "Russian Federation",
+                "Brazil",
+                "Indonesia",
+                "Ukraine",
+                "Papua New Guinea",
+                "South Sudan",
+                "Guyana",
+                "Argentina",
+                "Congo, Dem. Rep.",
+                "Mozambique"
+              ]
+            }
           },
           {
-            "filter": "isValid(datum.ha) && isFinite(datum.ha)"
-          },
-          {
-            "aggregate": [
-              {
-                "op": "sum",
-                "field": "ha",
-                "as": "total"
-              }
-            ],
-            "groupby": [
-              "Target Country"
-            ]
-          },
-          {
-            "window": [
-              {
-                "op": "row_number",
-                "as": "rank"
-              }
-            ],
-            "sort": [
-              {
-                "field": "total",
-                "order": "descending"
-              }
-            ]
-          },
-          {
-            "filter": "datum.rank <= 10"
-          },
-          {
-            "calculate": "datum.total / 1e6",
+            "calculate": "datum.Hectares / 1e6",
             "as": "millions"
-          },
-          {
-            "calculate": "datum['Target Country']",
-            "as": "country"
           }
         ],
         "mark": {
@@ -191,7 +168,7 @@
         },
         "encoding": {
           "y": {
-            "field": "country",
+            "field": "Target Country",
             "type": "nominal",
             "sort": "-x",
             "axis": {
@@ -200,6 +177,7 @@
           },
           "x": {
             "field": "millions",
+            "aggregate": "sum",
             "type": "quantitative",
             "axis": {
               "title": "Land in deals (million hectares)",
@@ -209,24 +187,18 @@
           },
           "tooltip": [
             {
-              "field": "country",
+              "field": "Target Country",
               "type": "nominal",
               "title": "Target country"
             },
             {
               "field": "millions",
+              "aggregate": "sum",
               "type": "quantitative",
               "format": ".1f",
               "title": "Million hectares"
             }
           ]
-        },
-        "data": {
-          "url": "https://raw.githubusercontent.com/datasets/land-matrix/main/data/database.csv",
-          "format": {
-            "type": "dsv",
-            "delimiter": ";"
-          }
         }
       }
     }
